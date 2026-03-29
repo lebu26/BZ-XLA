@@ -1,0 +1,39 @@
+2026-03-29 16:43:27.893550: I tensorflow_serving/model_servers/server.cc:78] Building single TensorFlow model file config:  model_name: DLRM model_base_path: /home/bule/01-projects/03-xla/BZ-XLA/models/model_DLRM/1731305215
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1774773807.893970   93630 server_core.cc:516] Adding/updating models.
+I0000 00:00:1774773807.893997   93630 server_core.cc:645]  (Re-)adding model: DLRM
+2026-03-29 16:43:28.098312: I tensorflow_serving/core/basic_manager.cc:773] Successfully reserved resources to load servable {name: DLRM version: 1}
+2026-03-29 16:43:28.098349: I tensorflow_serving/core/loader_harness.cc:70] Approving load for servable version {name: DLRM version: 1}
+2026-03-29 16:43:28.098365: I tensorflow_serving/core/loader_harness.cc:78] Loading servable version {name: DLRM version: 1}
+2026-03-29 16:43:28.098480: I external/org_tensorflow/tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: /home/bule/01-projects/03-xla/BZ-XLA/models/model_DLRM/1731305215/1
+2026-03-29 16:43:28.102807: I external/org_tensorflow/tensorflow/cc/saved_model/reader.cc:52] Reading meta graph with tags { serve }
+2026-03-29 16:43:28.102832: I external/org_tensorflow/tensorflow/cc/saved_model/reader.cc:147] Reading SavedModel debug info (if present) from: /home/bule/01-projects/03-xla/BZ-XLA/models/model_DLRM/1731305215/1
+I0000 00:00:1774773808.145005   93696 mlir_graph_optimization_pass.cc:437] MLIR V1 optimization pass is not enabled
+2026-03-29 16:43:28.158092: I external/org_tensorflow/tensorflow/cc/saved_model/loader.cc:236] Restoring SavedModel bundle.
+2026-03-29 16:43:28.215292: I external/org_tensorflow/tensorflow/core/util/dump_graph.cc:242] Dumped Graph to /home/bule/01-projects/03-xla/BZ-XLA/tmp/tf_dump_graph/before_mark_for_compilation.pbtxt
+2026-03-29 16:43:28.217819: I external/org_tensorflow/tensorflow/core/util/dump_graph.cc:242] Dumped Graph to /home/bule/01-projects/03-xla/BZ-XLA/tmp/tf_dump_graph/mark_for_compilation.pbtxt
+2026-03-29 16:43:28.220730: I external/org_tensorflow/tensorflow/core/util/dump_graph.cc:242] Dumped Graph to /home/bule/01-projects/03-xla/BZ-XLA/tmp/tf_dump_graph/mark_for_compilation_annotated.pbtxt
+2026-03-29 16:43:28.223616: I external/org_tensorflow/tensorflow/core/util/dump_graph.cc:242] Dumped Graph to /home/bule/01-projects/03-xla/BZ-XLA/tmp/tf_dump_graph/before_increase_dynamism_for_auto_jit_pass.pbtxt
+2026-03-29 16:43:28.278048: I external/local_xla/xla/service/service.cc:152] XLA service 0xea41c91e0770 initialized for platform Host (this does not guarantee that XLA will be used). Devices:
+2026-03-29 16:43:28.278080: I external/local_xla/xla/service/service.cc:160]   StreamExecutor device (0): Host, Default Version
+2026-03-29 16:43:28.280662: I external/local_xla/xla/service/dump.cc:562] HloModule dump enabled with path prefix: , suffix: before_optimizations
+I0000 00:00:1774773808.348730   94210 device_compiler.h:201] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+2026-03-29 16:43:28.349479: I external/org_tensorflow/tensorflow/cc/saved_model/loader.cc:220] Running initialization op on SavedModel bundle at path: /home/bule/01-projects/03-xla/BZ-XLA/models/model_DLRM/1731305215/1
+2026-03-29 16:43:28.372265: I external/org_tensorflow/tensorflow/core/util/dump_graph.cc:242] Dumped Graph to /home/bule/01-projects/03-xla/BZ-XLA/tmp/tf_dump_graph/before_mark_for_compilation_1.pbtxt
+2026-03-29 16:43:28.372469: I external/org_tensorflow/tensorflow/core/util/dump_graph.cc:242] Dumped Graph to /home/bule/01-projects/03-xla/BZ-XLA/tmp/tf_dump_graph/mark_for_compilation_1.pbtxt
+2026-03-29 16:43:28.372622: I external/org_tensorflow/tensorflow/core/util/dump_graph.cc:242] Dumped Graph to /home/bule/01-projects/03-xla/BZ-XLA/tmp/tf_dump_graph/mark_for_compilation_annotated_1.pbtxt
+2026-03-29 16:43:28.372784: I external/org_tensorflow/tensorflow/core/util/dump_graph.cc:242] Dumped Graph to /home/bule/01-projects/03-xla/BZ-XLA/tmp/tf_dump_graph/before_increase_dynamism_for_auto_jit_pass_1.pbtxt
+2026-03-29 16:43:28.435672: I external/org_tensorflow/tensorflow/cc/saved_model/loader.cc:471] SavedModel load for tags { serve }; Status: success: OK. Took 337188 microseconds.
+2026-03-29 16:43:28.437388: I tensorflow_serving/servables/tensorflow/saved_model_warmup_util.cc:79] No warmup data file found at /home/bule/01-projects/03-xla/BZ-XLA/models/model_DLRM/1731305215/1/assets.extra/tf_serving_warmup_requests
+2026-03-29 16:43:28.541325: I tensorflow_serving/core/loader_harness.cc:104] Successfully loaded servable version {name: DLRM version: 1}
+I0000 00:00:1774773808.544606   93630 server_core.cc:537] Finished adding/updating models
+2026-03-29 16:43:28.545310: I tensorflow_serving/model_servers/server.cc:122] Using InsecureServerCredentials
+2026-03-29 16:43:28.545331: I tensorflow_serving/model_servers/server.cc:393] Profiler service is enabled
+2026-03-29 16:43:28.545937: I tensorflow_serving/model_servers/server.cc:428] Running gRPC ModelServer at 0.0.0.0:8600 ...
+[evhttp_server.cc : 261] NET_LOG: Entering the event loop ...
+2026-03-29 16:43:28.549896: I tensorflow_serving/model_servers/server.cc:449] Exporting HTTP/REST API at:localhost:8601 ...
+2026-03-29 16:43:33.442065: I external/org_tensorflow/tensorflow/core/util/dump_graph.cc:242] Dumped Graph to /home/bule/01-projects/03-xla/BZ-XLA/tmp/tf_dump_graph/before_mark_for_compilation_2.pbtxt
+2026-03-29 16:43:33.481588: I external/org_tensorflow/tensorflow/core/util/dump_graph.cc:242] Dumped Graph to /home/bule/01-projects/03-xla/BZ-XLA/tmp/tf_dump_graph/mark_for_compilation_2.pbtxt
+2026-03-29 16:43:33.523269: I external/org_tensorflow/tensorflow/core/util/dump_graph.cc:242] Dumped Graph to /home/bule/01-projects/03-xla/BZ-XLA/tmp/tf_dump_graph/mark_for_compilation_annotated_2.pbtxt
+2026-03-29 16:43:33.563787: I external/org_tensorflow/tensorflow/core/util/dump_graph.cc:242] Dumped Graph to /home/bule/01-projects/03-xla/BZ-XLA/tmp/tf_dump_graph/before_increase_dynamism_for_auto_jit_pass_2.pbtxt
+2026-03-29 16:43:48.978711: I external/org_tensorflow/tensorflow/compiler/mlir/tensorflow/utils/dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.

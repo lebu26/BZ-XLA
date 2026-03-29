@@ -1,0 +1,438 @@
+BufferAssignment:
+allocation 0: size 27648, output shape is |f32[16<A>,432]|, maybe-live-out:
+ value: <44 broadcast_divide_fusion @0> (size=64,offset=0): f32[16]{0}
+ value: <74 concatenate.104 @0> (size=27648,offset=0): f32[16<A>,432]{1,0}
+allocation 1: size 1024, parameter 0, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <43 arg0.1 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 2: size 1024, parameter 3, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <48 arg3.4 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 3: size 1024, parameter 4, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <49 arg4.5 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 4: size 1024, parameter 5, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <50 arg5.6 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 5: size 1024, parameter 6, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <51 arg6.7 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 6: size 1024, parameter 7, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <52 arg7.8 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 7: size 1024, parameter 8, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <53 arg8.9 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 8: size 1024, parameter 9, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <54 arg9.10 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 9: size 1024, parameter 10, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <55 arg10.11 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 10: size 1024, parameter 11, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <56 arg11.12 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 11: size 1024, parameter 12, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <57 arg12.13 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 12: size 1024, parameter 13, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <58 arg13.14 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 13: size 1024, parameter 14, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <59 arg14.15 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 14: size 1024, parameter 15, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <60 arg15.16 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 15: size 1024, parameter 16, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <61 arg16.17 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 16: size 1024, parameter 17, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <62 arg17.18 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 17: size 1024, parameter 18, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <63 arg18.19 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 18: size 1024, parameter 19, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <64 arg19.20 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 19: size 1024, parameter 20, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <65 arg20.21 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 20: size 1024, parameter 21, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <66 arg21.22 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 21: size 1024, parameter 22, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <67 arg22.23 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 22: size 1024, parameter 23, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <68 arg23.24 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 23: size 1024, parameter 24, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <69 arg24.25 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 24: size 1024, parameter 25, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <70 arg25.26 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 25: size 1024, parameter 26, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <71 arg26.27 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 26: size 1024, parameter 27, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <72 arg27.28 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 27: size 1024, parameter 28, shape |f32[16<A>,16]| at ShapeIndex {}:
+ value: <73 arg28.29 @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+allocation 28: size 64, parameter 2, shape |f32[16]| at ShapeIndex {}:
+ value: <40 arg2.3 @0> (size=64,offset=0): f32[16]{0}
+allocation 29: size 64, parameter 1, shape |f32[16]| at ShapeIndex {}:
+ value: <46 arg1.2 @0> (size=64,offset=0): f32[16]{0}
+allocation 30: size 4, constant:
+ value: <41 constant @0> (size=4,offset=0): s32[1<A>]{0}
+allocation 31: size 4, thread-local:
+ value: <5 add.83 @0> (size=4,offset=0): f32[]
+allocation 32: size 4, thread-local:
+ value: <0 x.63 @0> (size=4,offset=0): f32[]
+allocation 33: size 4, thread-local:
+ value: <1 y.64 @0> (size=4,offset=0): f32[]
+allocation 34: size 4, thread-local:
+ value: <2 add.65 @0> (size=4,offset=0): f32[]
+allocation 35: size 4, thread-local:
+ value: <3 x.81 @0> (size=4,offset=0): f32[]
+allocation 36: size 4, thread-local:
+ value: <4 y.82 @0> (size=4,offset=0): f32[]
+allocation 37: size 1088, preallocated-temp:
+ value: <42 custom-call @0> (size=4,offset=0): s32[]
+ value: <45 add_rsqrt_fusion @0> (size=64,offset=1024): f32[16]{0}
+ value: <47 broadcast_add_fusion @0> (size=1024,offset=0): f32[16<A>,16]{1,0}
+
+Total bytes used: 56540 (55.2KiB)
+
+Used values:
+<0 x.63 @0>
+ positions:
+  x.63
+ uses:
+  add.65, operand 0
+ from instruction: %x.63 = f32[] parameter(0)
+<1 y.64 @0>
+ positions:
+  y.64
+ uses:
+  add.65, operand 1
+ from instruction: %y.64 = f32[] parameter(1)
+<2 add.65 @0>
+ positions:
+  add.65
+ uses:
+ from instruction: %add.65 = f32[] add(%x.63, %y.64)
+<3 x.81 @0>
+ positions:
+  x.81
+ uses:
+  add.83, operand 0
+ from instruction: %x.81 = f32[] parameter(0)
+<4 y.82 @0>
+ positions:
+  y.82
+ uses:
+  add.83, operand 1
+ from instruction: %y.82 = f32[] parameter(1)
+<5 add.83 @0>
+ positions:
+  add.83
+ uses:
+ from instruction: %add.83 = f32[] add(%x.81, %y.82)
+<40 arg2.3 @0>
+ positions:
+  arg2.3
+ uses:
+  broadcast_add_fusion, operand 0
+ from instruction: %arg2.3 = f32[16]{0} parameter(2), parameter_replication={false}
+<41 constant @0>
+ positions:
+  constant
+ uses:
+  custom-call, operand 0
+ from instruction: %constant = s32[1<A>]{0} constant({16})
+<42 custom-call @0>
+ positions:
+  custom-call
+ uses:
+  broadcast_divide_fusion, operand 0
+  add_rsqrt_fusion, operand 2
+ from instruction: %custom-call = s32[] custom-call(%constant), custom_call_target="GetExpressionValue", frontend_attributes={dynamic_constant_expr="variable_id: 1",dynamic_constant_index="0"}, metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+<43 arg0.1 @0>
+ positions:
+  arg0.1
+ uses:
+  broadcast_divide_fusion, operand 1
+  broadcast_add_fusion, operand 2
+  add_rsqrt_fusion, operand 0
+ from instruction: %arg0.1 = f32[16<A>,16]{1,0} parameter(0), parameter_replication={false}
+<44 broadcast_divide_fusion @0>
+ positions:
+  broadcast_divide_fusion
+ uses:
+  broadcast_add_fusion, operand 1
+  add_rsqrt_fusion, operand 1
+ from instruction: %broadcast_divide_fusion = f32[16]{0} fusion(%custom-call, %arg0.1), kind=kLoop, calls=%fused_computation.2, metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+<45 add_rsqrt_fusion @0>
+ positions:
+  add_rsqrt_fusion
+ uses:
+  broadcast_add_fusion, operand 3
+ from instruction: %add_rsqrt_fusion = f32[16]{0} fusion(%arg0.1, %broadcast_divide_fusion, %custom-call), kind=kLoop, calls=%fused_computation.1, metadata={op_type="Rsqrt" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/batchnorm/Rsqrt"}
+<46 arg1.2 @0>
+ positions:
+  arg1.2
+ uses:
+  broadcast_add_fusion, operand 4
+ from instruction: %arg1.2 = f32[16]{0} parameter(1), parameter_replication={false}
+<47 broadcast_add_fusion @0>
+ positions:
+  broadcast_add_fusion
+ uses:
+  concatenate.104, operand 0
+ from instruction: %broadcast_add_fusion = f32[16<A>,16]{1,0} fusion(%arg2.3, %broadcast_divide_fusion, %arg0.1, %add_rsqrt_fusion, %arg1.2), kind=kLoop, calls=%fused_computation, metadata={op_type="AddV2" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/batchnorm/add_1" source_file="dummy_file_name" source_line=10}
+<48 arg3.4 @0>
+ positions:
+  arg3.4
+ uses:
+  concatenate.104, operand 1
+ from instruction: %arg3.4 = f32[16<A>,16]{1,0} parameter(3), parameter_replication={false}
+<49 arg4.5 @0>
+ positions:
+  arg4.5
+ uses:
+  concatenate.104, operand 2
+ from instruction: %arg4.5 = f32[16<A>,16]{1,0} parameter(4), parameter_replication={false}
+<50 arg5.6 @0>
+ positions:
+  arg5.6
+ uses:
+  concatenate.104, operand 3
+ from instruction: %arg5.6 = f32[16<A>,16]{1,0} parameter(5), parameter_replication={false}
+<51 arg6.7 @0>
+ positions:
+  arg6.7
+ uses:
+  concatenate.104, operand 4
+ from instruction: %arg6.7 = f32[16<A>,16]{1,0} parameter(6), parameter_replication={false}
+<52 arg7.8 @0>
+ positions:
+  arg7.8
+ uses:
+  concatenate.104, operand 5
+ from instruction: %arg7.8 = f32[16<A>,16]{1,0} parameter(7), parameter_replication={false}
+<53 arg8.9 @0>
+ positions:
+  arg8.9
+ uses:
+  concatenate.104, operand 6
+ from instruction: %arg8.9 = f32[16<A>,16]{1,0} parameter(8), parameter_replication={false}
+<54 arg9.10 @0>
+ positions:
+  arg9.10
+ uses:
+  concatenate.104, operand 7
+ from instruction: %arg9.10 = f32[16<A>,16]{1,0} parameter(9), parameter_replication={false}
+<55 arg10.11 @0>
+ positions:
+  arg10.11
+ uses:
+  concatenate.104, operand 8
+ from instruction: %arg10.11 = f32[16<A>,16]{1,0} parameter(10), parameter_replication={false}
+<56 arg11.12 @0>
+ positions:
+  arg11.12
+ uses:
+  concatenate.104, operand 9
+ from instruction: %arg11.12 = f32[16<A>,16]{1,0} parameter(11), parameter_replication={false}
+<57 arg12.13 @0>
+ positions:
+  arg12.13
+ uses:
+  concatenate.104, operand 10
+ from instruction: %arg12.13 = f32[16<A>,16]{1,0} parameter(12), parameter_replication={false}
+<58 arg13.14 @0>
+ positions:
+  arg13.14
+ uses:
+  concatenate.104, operand 11
+ from instruction: %arg13.14 = f32[16<A>,16]{1,0} parameter(13), parameter_replication={false}
+<59 arg14.15 @0>
+ positions:
+  arg14.15
+ uses:
+  concatenate.104, operand 12
+ from instruction: %arg14.15 = f32[16<A>,16]{1,0} parameter(14), parameter_replication={false}
+<60 arg15.16 @0>
+ positions:
+  arg15.16
+ uses:
+  concatenate.104, operand 13
+ from instruction: %arg15.16 = f32[16<A>,16]{1,0} parameter(15), parameter_replication={false}
+<61 arg16.17 @0>
+ positions:
+  arg16.17
+ uses:
+  concatenate.104, operand 14
+ from instruction: %arg16.17 = f32[16<A>,16]{1,0} parameter(16), parameter_replication={false}
+<62 arg17.18 @0>
+ positions:
+  arg17.18
+ uses:
+  concatenate.104, operand 15
+ from instruction: %arg17.18 = f32[16<A>,16]{1,0} parameter(17), parameter_replication={false}
+<63 arg18.19 @0>
+ positions:
+  arg18.19
+ uses:
+  concatenate.104, operand 16
+ from instruction: %arg18.19 = f32[16<A>,16]{1,0} parameter(18), parameter_replication={false}
+<64 arg19.20 @0>
+ positions:
+  arg19.20
+ uses:
+  concatenate.104, operand 17
+ from instruction: %arg19.20 = f32[16<A>,16]{1,0} parameter(19), parameter_replication={false}
+<65 arg20.21 @0>
+ positions:
+  arg20.21
+ uses:
+  concatenate.104, operand 18
+ from instruction: %arg20.21 = f32[16<A>,16]{1,0} parameter(20), parameter_replication={false}
+<66 arg21.22 @0>
+ positions:
+  arg21.22
+ uses:
+  concatenate.104, operand 19
+ from instruction: %arg21.22 = f32[16<A>,16]{1,0} parameter(21), parameter_replication={false}
+<67 arg22.23 @0>
+ positions:
+  arg22.23
+ uses:
+  concatenate.104, operand 20
+ from instruction: %arg22.23 = f32[16<A>,16]{1,0} parameter(22), parameter_replication={false}
+<68 arg23.24 @0>
+ positions:
+  arg23.24
+ uses:
+  concatenate.104, operand 21
+ from instruction: %arg23.24 = f32[16<A>,16]{1,0} parameter(23), parameter_replication={false}
+<69 arg24.25 @0>
+ positions:
+  arg24.25
+ uses:
+  concatenate.104, operand 22
+ from instruction: %arg24.25 = f32[16<A>,16]{1,0} parameter(24), parameter_replication={false}
+<70 arg25.26 @0>
+ positions:
+  arg25.26
+ uses:
+  concatenate.104, operand 23
+ from instruction: %arg25.26 = f32[16<A>,16]{1,0} parameter(25), parameter_replication={false}
+<71 arg26.27 @0>
+ positions:
+  arg26.27
+ uses:
+  concatenate.104, operand 24
+ from instruction: %arg26.27 = f32[16<A>,16]{1,0} parameter(26), parameter_replication={false}
+<72 arg27.28 @0>
+ positions:
+  arg27.28
+ uses:
+  concatenate.104, operand 25
+ from instruction: %arg27.28 = f32[16<A>,16]{1,0} parameter(27), parameter_replication={false}
+<73 arg28.29 @0>
+ positions:
+  arg28.29
+ uses:
+  concatenate.104, operand 26
+ from instruction: %arg28.29 = f32[16<A>,16]{1,0} parameter(28), parameter_replication={false}
+<74 concatenate.104 @0>
+ positions:
+  concatenate.104
+ uses:
+ from instruction: %concatenate.104 = f32[16<A>,432]{1,0} concatenate(%broadcast_add_fusion, %arg3.4, %arg4.5, %arg5.6, %arg6.7, /*index=5*/%arg7.8, %arg8.9, %arg9.10, %arg10.11, %arg11.12, /*index=10*/%arg12.13, %arg13.14, %arg14.15, %arg15.16, %arg16.17, /*index=15*/%arg17.18, %arg18.19, %arg19.20, %arg20.21, %arg21.22, /*index=20*/%arg22.23, %arg23.24, %arg24.25, %arg25.26, %arg26.27, /*index=25*/%arg27.28, %arg28.29), dimensions={1}, metadata={op_type="ConcatV2" op_name="concat" source_file="dummy_file_name" source_line=10}
+
+
+HloLiveRange (max 35):
+  InstructionSequence:
+    0:arg0.1
+    1:arg1.2
+    2:arg2.3
+    3:arg3.4
+    4:arg4.5
+    5:arg5.6
+    6:arg6.7
+    7:arg7.8
+    8:arg8.9
+    9:arg9.10
+    10:arg10.11
+    11:arg11.12
+    12:arg12.13
+    13:arg13.14
+    14:arg14.15
+    15:arg15.16
+    16:arg16.17
+    17:arg17.18
+    18:arg18.19
+    19:arg19.20
+    20:arg20.21
+    21:arg21.22
+    22:arg22.23
+    23:arg23.24
+    24:arg24.25
+    25:arg25.26
+    26:arg26.27
+    27:arg27.28
+    28:arg28.29
+    29:constant
+    30:custom-call
+    31:broadcast_divide_fusion
+    32:add_rsqrt_fusion
+    33:broadcast_add_fusion
+    34:concatenate.104
+  BufferLiveRange:
+    arg2.3{}:0-35
+    constant{}:29-30
+    custom-call{}:30-32
+    arg0.1{}:0-35
+    broadcast_divide_fusion{}:31-33
+    add_rsqrt_fusion{}:32-33
+    arg1.2{}:0-35
+    broadcast_add_fusion{}:33-34
+    arg3.4{}:0-35
+    arg4.5{}:0-35
+    arg5.6{}:0-35
+    arg6.7{}:0-35
+    arg7.8{}:0-35
+    arg8.9{}:0-35
+    arg9.10{}:0-35
+    arg10.11{}:0-35
+    arg11.12{}:0-35
+    arg12.13{}:0-35
+    arg13.14{}:0-35
+    arg14.15{}:0-35
+    arg15.16{}:0-35
+    arg16.17{}:0-35
+    arg17.18{}:0-35
+    arg18.19{}:0-35
+    arg19.20{}:0-35
+    arg20.21{}:0-35
+    arg21.22{}:0-35
+    arg22.23{}:0-35
+    arg23.24{}:0-35
+    arg24.25{}:0-35
+    arg25.26{}:0-35
+    arg26.27{}:0-35
+    arg27.28{}:0-35
+    arg28.29{}:0-35
+    concatenate.104{}:34-35
+  Live ranges at 34 (peak):
+    concatenate.104{}: 27648 bytes (cumulative: 27648 bytes)
+    arg0.1{}: 1024 bytes (cumulative: 28672 bytes)
+    arg10.11{}: 1024 bytes (cumulative: 29696 bytes)
+    arg11.12{}: 1024 bytes (cumulative: 30720 bytes)
+    arg12.13{}: 1024 bytes (cumulative: 31744 bytes)
+    arg13.14{}: 1024 bytes (cumulative: 32768 bytes)
+    arg14.15{}: 1024 bytes (cumulative: 33792 bytes)
+    arg15.16{}: 1024 bytes (cumulative: 34816 bytes)
+    arg16.17{}: 1024 bytes (cumulative: 35840 bytes)
+    arg17.18{}: 1024 bytes (cumulative: 36864 bytes)
+    arg18.19{}: 1024 bytes (cumulative: 37888 bytes)
+    arg19.20{}: 1024 bytes (cumulative: 38912 bytes)
+    arg20.21{}: 1024 bytes (cumulative: 39936 bytes)
+    arg21.22{}: 1024 bytes (cumulative: 40960 bytes)
+    arg22.23{}: 1024 bytes (cumulative: 41984 bytes)
+    arg23.24{}: 1024 bytes (cumulative: 43008 bytes)
+    arg24.25{}: 1024 bytes (cumulative: 44032 bytes)
+    arg25.26{}: 1024 bytes (cumulative: 45056 bytes)
+    arg26.27{}: 1024 bytes (cumulative: 46080 bytes)
+    arg27.28{}: 1024 bytes (cumulative: 47104 bytes)
+    arg28.29{}: 1024 bytes (cumulative: 48128 bytes)
+    arg3.4{}: 1024 bytes (cumulative: 49152 bytes)
+    arg4.5{}: 1024 bytes (cumulative: 50176 bytes)
+    arg5.6{}: 1024 bytes (cumulative: 51200 bytes)
+    arg6.7{}: 1024 bytes (cumulative: 52224 bytes)
+    arg7.8{}: 1024 bytes (cumulative: 53248 bytes)
+    arg8.9{}: 1024 bytes (cumulative: 54272 bytes)
+    arg9.10{}: 1024 bytes (cumulative: 55296 bytes)
+    broadcast_add_fusion{}: 1024 bytes (cumulative: 56320 bytes)
+    arg1.2{}: 64 bytes (cumulative: 56384 bytes)
+    arg2.3{}: 64 bytes (cumulative: 56448 bytes)

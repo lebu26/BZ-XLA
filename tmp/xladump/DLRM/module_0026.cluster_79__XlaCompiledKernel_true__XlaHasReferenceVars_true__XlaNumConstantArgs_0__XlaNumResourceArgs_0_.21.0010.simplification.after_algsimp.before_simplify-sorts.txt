@@ -1,0 +1,11 @@
+HloModule cluster_79__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.21, entry_computation_layout={(s64[2]{0})->s64[2]{0}}
+
+ENTRY %cluster_79__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.21 (arg0.1: s64[2]) -> s64[2] {
+  %arg0.1 = s64[2]{0} parameter(0), parameter_replication={false}
+  %slice.5 = s64[1]{0} slice(%arg0.1), slice={[0:1]}, metadata={op_type="Slice" op_name="input_layer/sparse_input_layer/input_layer/C3_embedding/C3_embedding_weights/Slice" source_file="dummy_file_name" source_line=10}
+  %slice.2 = s64[1]{0} slice(%arg0.1), slice={[1:2]}, metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C3_embedding/C3_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %reshape.5 = s64[] reshape(%slice.2), metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C3_embedding/C3_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %reshape.16 = s64[1]{0} reshape(%reshape.5), metadata={op_type="Pack" op_name="input_layer/sparse_input_layer/input_layer/C3_embedding/C3_embedding_weights/Cast/x" source_file="dummy_file_name" source_line=10}
+  ROOT %concatenate.17 = s64[2]{0} concatenate(%slice.5, %reshape.16), dimensions={0}, metadata={op_type="Pack" op_name="input_layer/sparse_input_layer/input_layer/C3_embedding/C3_embedding_weights/Cast/x" source_file="dummy_file_name" source_line=10}
+}
+

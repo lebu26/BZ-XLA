@@ -1,0 +1,44 @@
+Total bytes used: 73756 (72.0KiB)
+
+Allocations sorted by size:
+
+cumulative_size; total_size - cumulative_size; allocation
+------------------------------------------------------------------------------
+   32.0KiB( 44%);    40.0KiB; allocation 0: size 32.0KiB, output shape is |f32[16<A>,512]|, maybe-live-out:
+   64.0KiB( 89%);     8.0KiB; allocation 1: size 32.0KiB, parameter 0, shape |f32[16<A>,512]| at ShapeIndex {}:
+   68.0KiB( 94%);     4.0KiB; allocation 11: size 4.0KiB, preallocated-temp:
+   70.0KiB( 97%);     2.0KiB; allocation 2: size 2.0KiB, parameter 2, shape |f32[512]| at ShapeIndex {}:
+   72.0KiB(100%);        28B; allocation 3: size 2.0KiB, parameter 1, shape |f32[512]| at ShapeIndex {}:
+   72.0KiB(100%);        24B; allocation 4: size 4B, constant:
+   72.0KiB(100%);        20B; allocation 5: size 4B, thread-local:
+   72.0KiB(100%);        16B; allocation 6: size 4B, thread-local:
+   72.0KiB(100%);        12B; allocation 7: size 4B, thread-local:
+   72.0KiB(100%);         8B; allocation 8: size 4B, thread-local:
+   72.0KiB(100%);         4B; allocation 9: size 4B, thread-local:
+   72.0KiB(100%);         0B; allocation 10: size 4B, thread-local:
+
+
+Allocations sorted by size with their values:
+allocation 0: size 32.0KiB, output shape is |f32[16<A>,512]|, maybe-live-out:
+
+	cumulative_size;       size;       offset; used_by_n_values; shapes_list
+	------------------------------------------------------------
+	  32.0KiB(100%);    32.0KiB;            0;                2; f32[16<A>,512], s32[]
+
+allocation 1: size 32.0KiB, parameter 0, shape |f32[16<A>,512]| at ShapeIndex {}:
+allocation 11: size 4.0KiB, preallocated-temp:
+
+	cumulative_size;       size;       offset; used_by_n_values; shapes_list
+	------------------------------------------------------------
+	   2.0KiB( 50%);     2.0KiB;         2048;                1; f32[512]
+	   4.0KiB(100%);     2.0KiB;            0;                1; f32[512]
+
+allocation 2: size 2.0KiB, parameter 2, shape |f32[512]| at ShapeIndex {}:
+allocation 3: size 2.0KiB, parameter 1, shape |f32[512]| at ShapeIndex {}:
+allocation 4: size 4B, constant:
+allocation 5: size 4B, thread-local:
+allocation 6: size 4B, thread-local:
+allocation 7: size 4B, thread-local:
+allocation 8: size 4B, thread-local:
+allocation 9: size 4B, thread-local:
+allocation 10: size 4B, thread-local:

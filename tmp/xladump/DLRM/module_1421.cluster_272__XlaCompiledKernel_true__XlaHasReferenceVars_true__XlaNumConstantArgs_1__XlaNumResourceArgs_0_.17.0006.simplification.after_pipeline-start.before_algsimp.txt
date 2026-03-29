@@ -1,0 +1,8 @@
+HloModule cluster_272__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_1__XlaNumResourceArgs_0_.17, entry_computation_layout={(f32[16<A>,16]{1,0})->f32[16<A>,16]{1,0}}
+
+ENTRY %cluster_272__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_1__XlaNumResourceArgs_0_.17 (arg0.1: f32[16<A>,16]) -> f32[16<A>,16] {
+  %arg0.1 = f32[16<A>,16]{1,0} parameter(0), parameter_replication={false}
+  %tuple.15 = (f32[16<A>,16]{1,0}) tuple(%arg0.1), metadata={op_name="XLA_Retvals"}
+  ROOT %get-tuple-element.16 = f32[16<A>,16]{1,0} get-tuple-element(%tuple.15), index=0, metadata={op_name="XLA_Retvals"}
+}
+

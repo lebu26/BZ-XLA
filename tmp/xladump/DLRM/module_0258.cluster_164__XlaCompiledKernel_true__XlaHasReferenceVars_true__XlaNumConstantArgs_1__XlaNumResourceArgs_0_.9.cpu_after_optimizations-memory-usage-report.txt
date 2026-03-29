@@ -1,0 +1,15 @@
+Total bytes used: 640 (640B)
+
+Allocations sorted by size:
+
+cumulative_size; total_size - cumulative_size; allocation
+------------------------------------------------------------------------------
+      256B( 40%);       384B; allocation 0: size 256B, output shape is |s64[16<A>,2]|, maybe-live-out:
+      512B( 80%);       128B; allocation 1: size 256B, parameter 0, shape |s64[16<A>,2]| at ShapeIndex {}:
+      640B(100%);         0B; allocation 2: size 128B, parameter 1, shape |s64[16<A>]| at ShapeIndex {}:
+
+
+Allocations sorted by size with their values:
+allocation 0: size 256B, output shape is |s64[16<A>,2]|, maybe-live-out:
+allocation 1: size 256B, parameter 0, shape |s64[16<A>,2]| at ShapeIndex {}:
+allocation 2: size 128B, parameter 1, shape |s64[16<A>]| at ShapeIndex {}:

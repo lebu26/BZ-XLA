@@ -1,0 +1,12 @@
+HloModule cluster_280__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.7, entry_computation_layout={(f32[16<A>,1]{1,0})->f32[16<A>,1]{1,0}}
+
+ENTRY %cluster_280__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.7 (arg0.1: f32[16<A>,1]) -> f32[16<A>,1] {
+  %constant = f32[] constant(1)
+  %broadcast = f32[16<A>,1]{1,0} broadcast(%constant), dimensions={}
+  %arg0.1 = f32[16<A>,1]{1,0} parameter(0), parameter_replication={false}
+  %negate = f32[16<A>,1]{1,0} negate(%arg0.1)
+  %exponential = f32[16<A>,1]{1,0} exponential(%negate)
+  %add = f32[16<A>,1]{1,0} add(%broadcast, %exponential)
+  ROOT %divide = f32[16<A>,1]{1,0} divide(%broadcast, %add), metadata={op_type="Sigmoid" op_name="logits/Sigmoid"}
+}
+

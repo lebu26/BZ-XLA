@@ -1,0 +1,63 @@
+HloModule cluster_253__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.55, entry_computation_layout={(f32[16<A>,256]{1,0}, f32[256]{0}, f32[256]{0})->f32[16<A>,256]{1,0}}
+
+%mlp_bot_layer_mlp_bot_hiddenlayer_1_batch_normalization_moments_mean-reduction.10 (x.11: f32[], y.12: f32[]) -> f32[] {
+  %x.11 = f32[] parameter(0)
+  %y.12 = f32[] parameter(1)
+  ROOT %add.13 = f32[] add(%x.11, %y.12)
+}
+
+%mlp_bot_layer_mlp_bot_hiddenlayer_1_batch_normalization_moments_variance-reduction.28 (x.29: f32[], y.30: f32[]) -> f32[] {
+  %x.29 = f32[] parameter(0)
+  %y.30 = f32[] parameter(1)
+  ROOT %add.31 = f32[] add(%x.29, %y.30)
+}
+
+ENTRY %cluster_253__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.55 (arg0.1: f32[16<A>,256], arg1.2: f32[256], arg2.3: f32[256]) -> f32[16<A>,256] {
+  %arg0.1 = f32[16<A>,256]{1,0} parameter(0), parameter_replication={false}
+  %reshape.4 = f32[16<A>,256]{1,0} reshape(%arg0.1)
+  %arg1.2 = f32[256]{0} parameter(1), parameter_replication={false}
+  %reshape.5 = f32[256]{0} reshape(%arg1.2)
+  %arg2.3 = f32[256]{0} parameter(2), parameter_replication={false}
+  %reshape.6 = f32[256]{0} reshape(%arg2.3)
+  %convert.7 = f32[16<A>,256]{1,0} convert(%arg0.1), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %constant.8 = f32[] constant(0), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %convert.9 = f32[] convert(%constant.8), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %reduce.14 = f32[256]{0} reduce(%arg0.1, %constant.8), dimensions={0}, to_apply=%mlp_bot_layer_mlp_bot_hiddenlayer_1_batch_normalization_moments_mean-reduction.10, metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %constant.15 = s32[] constant(16), frontend_attributes={dynamic_constant_expr="variable_id: 1",dynamic_constant_index="0"}, metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %convert.16 = f32[] convert(%constant.15), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %broadcast.17 = f32[256]{0} broadcast(%convert.16), dimensions={}, metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %divide.18 = f32[256]{0} divide(%reduce.14, %broadcast.17), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %convert.19 = f32[256]{0} convert(%divide.18), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %reshape.20 = f32[1,256]{1,0} reshape(%divide.18), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %reshape.21 = f32[256]{0} reshape(%reshape.20), metadata={op_type="SquaredDifference" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/SquaredDifference" source_file="dummy_file_name" source_line=10}
+  %broadcast.22 = f32[16<A>,256]{1,0} broadcast(%divide.18), dimensions={1}, metadata={op_type="SquaredDifference" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/SquaredDifference" source_file="dummy_file_name" source_line=10}
+  %subtract.23 = f32[16<A>,256]{1,0} subtract(%arg0.1, %broadcast.22), metadata={op_type="SquaredDifference" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/SquaredDifference" source_file="dummy_file_name" source_line=10}
+  %multiply.24 = f32[16<A>,256]{1,0} multiply(%subtract.23, %subtract.23), metadata={op_type="SquaredDifference" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/SquaredDifference" source_file="dummy_file_name" source_line=10}
+  %convert.25 = f32[16<A>,256]{1,0} convert(%multiply.24), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %constant.26 = f32[] constant(0), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %convert.27 = f32[] convert(%constant.26), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %reduce.32 = f32[256]{0} reduce(%multiply.24, %constant.26), dimensions={0}, to_apply=%mlp_bot_layer_mlp_bot_hiddenlayer_1_batch_normalization_moments_variance-reduction.28, metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %constant.33 = s32[] constant(16), frontend_attributes={dynamic_constant_expr="variable_id: 1",dynamic_constant_index="0"}, metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %convert.34 = f32[] convert(%constant.33), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %broadcast.35 = f32[256]{0} broadcast(%convert.34), dimensions={}, metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %divide.36 = f32[256]{0} divide(%reduce.32, %broadcast.35), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %convert.37 = f32[256]{0} convert(%divide.36), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %reshape.38 = f32[1,256]{1,0} reshape(%divide.36), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %reshape.39 = f32[256]{0} reshape(%reshape.38), metadata={op_type="Squeeze" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/Squeeze_1" source_file="dummy_file_name" source_line=10}
+  %reshape.47 = f32[256]{0} reshape(%reshape.20), metadata={op_type="Squeeze" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moments/Squeeze" source_file="dummy_file_name" source_line=10}
+  %constant.40 = f32[] constant(0.001), metadata={op_type="AddV2" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/batchnorm/add" source_file="dummy_file_name" source_line=10}
+  %broadcast.41 = f32[256]{0} broadcast(%constant.40), dimensions={}, metadata={op_type="AddV2" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/batchnorm/add" source_file="dummy_file_name" source_line=10}
+  %add.42 = f32[256]{0} add(%broadcast.41, %divide.36), metadata={op_type="AddV2" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/batchnorm/add" source_file="dummy_file_name" source_line=10}
+  %rsqrt.43 = f32[256]{0} rsqrt(%add.42), metadata={op_type="Rsqrt" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/batchnorm/Rsqrt"}
+  %multiply.44 = f32[256]{0} multiply(%rsqrt.43, %arg1.2), metadata={op_type="Mul" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/batchnorm/mul" source_file="dummy_file_name" source_line=10}
+  %broadcast.45 = f32[16<A>,256]{1,0} broadcast(%multiply.44), dimensions={1}, metadata={op_type="Mul" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/batchnorm/mul_1" source_file="dummy_file_name" source_line=10}
+  %multiply.46 = f32[16<A>,256]{1,0} multiply(%arg0.1, %broadcast.45), metadata={op_type="Mul" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/batchnorm/mul_1" source_file="dummy_file_name" source_line=10}
+  %multiply.48 = f32[256]{0} multiply(%multiply.44, %divide.18), metadata={op_type="Mul" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/batchnorm/mul_2" source_file="dummy_file_name" source_line=10}
+  %subtract.49 = f32[256]{0} subtract(%arg2.3, %multiply.48), metadata={op_type="Sub" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/batchnorm/sub" source_file="dummy_file_name" source_line=10}
+  %broadcast.50 = f32[16<A>,256]{1,0} broadcast(%subtract.49), dimensions={1}, metadata={op_type="AddV2" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/batchnorm/add_1" source_file="dummy_file_name" source_line=10}
+  %add.51 = f32[16<A>,256]{1,0} add(%multiply.46, %broadcast.50), metadata={op_type="AddV2" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/batchnorm/add_1" source_file="dummy_file_name" source_line=10}
+  %reshape.52 = f32[16<A>,256]{1,0} reshape(%add.51), metadata={op_name="XLA_Retvals"}
+  %tuple.53 = (f32[16<A>,256]{1,0}) tuple(%add.51), metadata={op_name="XLA_Retvals"}
+  ROOT %get-tuple-element.54 = f32[16<A>,256]{1,0} get-tuple-element(%tuple.53), index=0, metadata={op_name="XLA_Retvals"}
+}
+

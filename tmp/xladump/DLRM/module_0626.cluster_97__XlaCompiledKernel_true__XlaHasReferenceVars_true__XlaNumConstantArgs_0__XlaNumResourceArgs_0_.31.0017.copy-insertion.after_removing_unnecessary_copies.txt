@@ -1,0 +1,19 @@
+HloModule cluster_97__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.31, entry_computation_layout={(f32[16<A>,1]{1,0}, f32[16<A>,1]{1,0}, f32[16<A>,1]{1,0}, f32[16<A>,1]{1,0}, f32[16<A>,1]{1,0}, /*index=5*/f32[16<A>,1]{1,0}, f32[16<A>,1]{1,0}, f32[16<A>,1]{1,0}, f32[16<A>,1]{1,0}, f32[16<A>,1]{1,0}, /*index=10*/f32[16<A>,1]{1,0}, f32[16<A>,1]{1,0}, f32[16<A>,1]{1,0})->f32[16<A>,13]{1,0}}
+
+ENTRY %cluster_97__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.31 (arg0.1: f32[16<A>,1], arg1.2: f32[16<A>,1], arg2.3: f32[16<A>,1], arg3.4: f32[16<A>,1], arg4.5: f32[16<A>,1], arg5.6: f32[16<A>,1], arg6.7: f32[16<A>,1], arg7.8: f32[16<A>,1], arg8.9: f32[16<A>,1], arg9.10: f32[16<A>,1], arg10.11: f32[16<A>,1], arg11.12: f32[16<A>,1], arg12.13: f32[16<A>,1]) -> f32[16<A>,13] {
+  %arg0.1 = f32[16<A>,1]{1,0} parameter(0), parameter_replication={false}
+  %arg1.2 = f32[16<A>,1]{1,0} parameter(1), parameter_replication={false}
+  %arg2.3 = f32[16<A>,1]{1,0} parameter(2), parameter_replication={false}
+  %arg3.4 = f32[16<A>,1]{1,0} parameter(3), parameter_replication={false}
+  %arg4.5 = f32[16<A>,1]{1,0} parameter(4), parameter_replication={false}
+  %arg5.6 = f32[16<A>,1]{1,0} parameter(5), parameter_replication={false}
+  %arg6.7 = f32[16<A>,1]{1,0} parameter(6), parameter_replication={false}
+  %arg7.8 = f32[16<A>,1]{1,0} parameter(7), parameter_replication={false}
+  %arg8.9 = f32[16<A>,1]{1,0} parameter(8), parameter_replication={false}
+  %arg9.10 = f32[16<A>,1]{1,0} parameter(9), parameter_replication={false}
+  %arg10.11 = f32[16<A>,1]{1,0} parameter(10), parameter_replication={false}
+  %arg11.12 = f32[16<A>,1]{1,0} parameter(11), parameter_replication={false}
+  %arg12.13 = f32[16<A>,1]{1,0} parameter(12), parameter_replication={false}
+  ROOT %concatenate.27 = f32[16<A>,13]{1,0} concatenate(%arg0.1, %arg1.2, %arg2.3, %arg3.4, %arg4.5, /*index=5*/%arg5.6, %arg6.7, %arg7.8, %arg8.9, %arg9.10, /*index=10*/%arg10.11, %arg11.12, %arg12.13), dimensions={1}, metadata={op_type="ConcatV2" op_name="input_layer/dense_input_layer/input_layer/concat" source_file="dummy_file_name" source_line=10}
+}
+

@@ -1,0 +1,35 @@
+BufferAssignment:
+allocation 0: size 16, output shape is |pred[16<A>,1]|, maybe-live-out:
+ value: <1 copy @0> (size=16,offset=0): pred[16<A>,1]{1,0}
+allocation 1: size 16, parameter 0, shape |pred[16<A>]| at ShapeIndex {}:
+ value: <0 arg0.1 @0> (size=16,offset=0): pred[16<A>]{0}
+
+Total bytes used: 32 (32B)
+
+Used values:
+<0 arg0.1 @0>
+ positions:
+  arg0.1
+  bitcast
+ uses:
+  bitcast, operand 0
+  copy, operand 0
+ from instruction: %arg0.1 = pred[16<A>]{0} parameter(0), parameter_replication={false}
+<1 copy @0>
+ positions:
+  copy
+ uses:
+ from instruction: %copy = pred[16<A>,1]{1,0} copy(%bitcast)
+
+
+HloLiveRange (max 3):
+  InstructionSequence:
+    0:arg0.1
+    1:bitcast
+    2:copy
+  BufferLiveRange:
+    arg0.1{}:0-3
+    copy{}:2-3
+  Live ranges at 2 (peak):
+    arg0.1{}: 16 bytes (cumulative: 16 bytes)
+    copy{}: 16 bytes (cumulative: 32 bytes)

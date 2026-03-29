@@ -1,0 +1,73 @@
+HloModule cluster_2__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.108, entry_computation_layout={(f32[16<A>,16]{1,0}, f32[16]{0}, f32[16]{0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, /*index=5*/f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, /*index=10*/f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, /*index=15*/f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, /*index=20*/f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, /*index=25*/f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0}, f32[16<A>,16]{1,0})->f32[16<A>,432]{1,0}}
+
+%mlp_bot_layer_mlp_bot_hiddenlayer_3_batch_normalization_moments_mean-reduction.62 (x.63: f32[], y.64: f32[]) -> f32[] {
+  %x.63 = f32[] parameter(0)
+  %y.64 = f32[] parameter(1)
+  ROOT %add.65 = f32[] add(%x.63, %y.64)
+}
+
+%mlp_bot_layer_mlp_bot_hiddenlayer_3_batch_normalization_moments_variance-reduction.80 (x.81: f32[], y.82: f32[]) -> f32[] {
+  %x.81 = f32[] parameter(0)
+  %y.82 = f32[] parameter(1)
+  ROOT %add.83 = f32[] add(%x.81, %y.82)
+}
+
+ENTRY %cluster_2__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.108 (arg0.1: f32[16<A>,16], arg1.2: f32[16], arg2.3: f32[16], arg3.4: f32[16<A>,16], arg4.5: f32[16<A>,16], arg5.6: f32[16<A>,16], arg6.7: f32[16<A>,16], arg7.8: f32[16<A>,16], arg8.9: f32[16<A>,16], arg9.10: f32[16<A>,16], arg10.11: f32[16<A>,16], arg11.12: f32[16<A>,16], arg12.13: f32[16<A>,16], arg13.14: f32[16<A>,16], arg14.15: f32[16<A>,16], arg15.16: f32[16<A>,16], arg16.17: f32[16<A>,16], arg17.18: f32[16<A>,16], arg18.19: f32[16<A>,16], arg19.20: f32[16<A>,16], arg20.21: f32[16<A>,16], arg21.22: f32[16<A>,16], arg22.23: f32[16<A>,16], arg23.24: f32[16<A>,16], arg24.25: f32[16<A>,16], arg25.26: f32[16<A>,16], arg26.27: f32[16<A>,16], arg27.28: f32[16<A>,16], arg28.29: f32[16<A>,16]) -> f32[16<A>,432] {
+  %arg0.1 = f32[16<A>,16]{1,0} parameter(0), parameter_replication={false}
+  %constant.92 = f32[] constant(0.001), metadata={op_type="AddV2" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/batchnorm/add" source_file="dummy_file_name" source_line=10}
+  %broadcast.93 = f32[16]{0} broadcast(%constant.92), dimensions={}, metadata={op_type="AddV2" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/batchnorm/add" source_file="dummy_file_name" source_line=10}
+  %constant.60 = f32[] constant(0), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %reduce.66 = f32[16]{0} reduce(%arg0.1, %constant.60), dimensions={0}, to_apply=%mlp_bot_layer_mlp_bot_hiddenlayer_3_batch_normalization_moments_mean-reduction.62, metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %constant.67 = s32[] constant(16), frontend_attributes={dynamic_constant_expr="variable_id: 1",dynamic_constant_index="0"}, metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %convert.68 = f32[] convert(%constant.67), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %broadcast.69 = f32[16]{0} broadcast(%convert.68), dimensions={}, metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %divide.70 = f32[16]{0} divide(%reduce.66, %broadcast.69), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/mean" source_file="dummy_file_name" source_line=10}
+  %broadcast.74 = f32[16<A>,16]{1,0} broadcast(%divide.70), dimensions={1}, metadata={op_type="SquaredDifference" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/SquaredDifference" source_file="dummy_file_name" source_line=10}
+  %subtract.75 = f32[16<A>,16]{1,0} subtract(%arg0.1, %broadcast.74), metadata={op_type="SquaredDifference" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/SquaredDifference" source_file="dummy_file_name" source_line=10}
+  %multiply.76 = f32[16<A>,16]{1,0} multiply(%subtract.75, %subtract.75), metadata={op_type="SquaredDifference" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/SquaredDifference" source_file="dummy_file_name" source_line=10}
+  %constant.78 = f32[] constant(0), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %reduce.84 = f32[16]{0} reduce(%multiply.76, %constant.78), dimensions={0}, to_apply=%mlp_bot_layer_mlp_bot_hiddenlayer_3_batch_normalization_moments_variance-reduction.80, metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %constant.85 = s32[] constant(16), frontend_attributes={dynamic_constant_expr="variable_id: 1",dynamic_constant_index="0"}, metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %convert.86 = f32[] convert(%constant.85), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %broadcast.87 = f32[16]{0} broadcast(%convert.86), dimensions={}, metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %divide.88 = f32[16]{0} divide(%reduce.84, %broadcast.87), metadata={op_type="Mean" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moments/variance" source_file="dummy_file_name" source_line=10}
+  %add.94 = f32[16]{0} add(%broadcast.93, %divide.88), metadata={op_type="AddV2" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/batchnorm/add" source_file="dummy_file_name" source_line=10}
+  %rsqrt.95 = f32[16]{0} rsqrt(%add.94), metadata={op_type="Rsqrt" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/batchnorm/Rsqrt"}
+  %arg1.2 = f32[16]{0} parameter(1), parameter_replication={false}
+  %multiply.96 = f32[16]{0} multiply(%rsqrt.95, %arg1.2), metadata={op_type="Mul" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/batchnorm/mul" source_file="dummy_file_name" source_line=10}
+  %broadcast.97 = f32[16<A>,16]{1,0} broadcast(%multiply.96), dimensions={1}, metadata={op_type="Mul" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/batchnorm/mul_1" source_file="dummy_file_name" source_line=10}
+  %multiply.98 = f32[16<A>,16]{1,0} multiply(%arg0.1, %broadcast.97), metadata={op_type="Mul" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/batchnorm/mul_1" source_file="dummy_file_name" source_line=10}
+  %arg2.3 = f32[16]{0} parameter(2), parameter_replication={false}
+  %multiply.100 = f32[16]{0} multiply(%multiply.96, %divide.70), metadata={op_type="Mul" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/batchnorm/mul_2" source_file="dummy_file_name" source_line=10}
+  %subtract.101 = f32[16]{0} subtract(%arg2.3, %multiply.100), metadata={op_type="Sub" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/batchnorm/sub" source_file="dummy_file_name" source_line=10}
+  %broadcast.102 = f32[16<A>,16]{1,0} broadcast(%subtract.101), dimensions={1}, metadata={op_type="AddV2" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/batchnorm/add_1" source_file="dummy_file_name" source_line=10}
+  %add.103 = f32[16<A>,16]{1,0} add(%multiply.98, %broadcast.102), metadata={op_type="AddV2" op_name="mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/batchnorm/add_1" source_file="dummy_file_name" source_line=10}
+  %arg3.4 = f32[16<A>,16]{1,0} parameter(3), parameter_replication={false}
+  %arg4.5 = f32[16<A>,16]{1,0} parameter(4), parameter_replication={false}
+  %arg5.6 = f32[16<A>,16]{1,0} parameter(5), parameter_replication={false}
+  %arg6.7 = f32[16<A>,16]{1,0} parameter(6), parameter_replication={false}
+  %arg7.8 = f32[16<A>,16]{1,0} parameter(7), parameter_replication={false}
+  %arg8.9 = f32[16<A>,16]{1,0} parameter(8), parameter_replication={false}
+  %arg9.10 = f32[16<A>,16]{1,0} parameter(9), parameter_replication={false}
+  %arg10.11 = f32[16<A>,16]{1,0} parameter(10), parameter_replication={false}
+  %arg11.12 = f32[16<A>,16]{1,0} parameter(11), parameter_replication={false}
+  %arg12.13 = f32[16<A>,16]{1,0} parameter(12), parameter_replication={false}
+  %arg13.14 = f32[16<A>,16]{1,0} parameter(13), parameter_replication={false}
+  %arg14.15 = f32[16<A>,16]{1,0} parameter(14), parameter_replication={false}
+  %arg15.16 = f32[16<A>,16]{1,0} parameter(15), parameter_replication={false}
+  %arg16.17 = f32[16<A>,16]{1,0} parameter(16), parameter_replication={false}
+  %arg17.18 = f32[16<A>,16]{1,0} parameter(17), parameter_replication={false}
+  %arg18.19 = f32[16<A>,16]{1,0} parameter(18), parameter_replication={false}
+  %arg19.20 = f32[16<A>,16]{1,0} parameter(19), parameter_replication={false}
+  %arg20.21 = f32[16<A>,16]{1,0} parameter(20), parameter_replication={false}
+  %arg21.22 = f32[16<A>,16]{1,0} parameter(21), parameter_replication={false}
+  %arg22.23 = f32[16<A>,16]{1,0} parameter(22), parameter_replication={false}
+  %arg23.24 = f32[16<A>,16]{1,0} parameter(23), parameter_replication={false}
+  %arg24.25 = f32[16<A>,16]{1,0} parameter(24), parameter_replication={false}
+  %arg25.26 = f32[16<A>,16]{1,0} parameter(25), parameter_replication={false}
+  %arg26.27 = f32[16<A>,16]{1,0} parameter(26), parameter_replication={false}
+  %arg27.28 = f32[16<A>,16]{1,0} parameter(27), parameter_replication={false}
+  %arg28.29 = f32[16<A>,16]{1,0} parameter(28), parameter_replication={false}
+  ROOT %concatenate.104 = f32[16<A>,432]{1,0} concatenate(%add.103, %arg3.4, %arg4.5, %arg5.6, %arg6.7, /*index=5*/%arg7.8, %arg8.9, %arg9.10, %arg10.11, %arg11.12, /*index=10*/%arg12.13, %arg13.14, %arg14.15, %arg15.16, %arg16.17, /*index=15*/%arg17.18, %arg18.19, %arg19.20, %arg20.21, %arg21.22, /*index=20*/%arg22.23, %arg23.24, %arg24.25, %arg25.26, %arg26.27, /*index=25*/%arg27.28, %arg28.29), dimensions={1}, metadata={op_type="ConcatV2" op_name="concat" source_file="dummy_file_name" source_line=10}
+}
+

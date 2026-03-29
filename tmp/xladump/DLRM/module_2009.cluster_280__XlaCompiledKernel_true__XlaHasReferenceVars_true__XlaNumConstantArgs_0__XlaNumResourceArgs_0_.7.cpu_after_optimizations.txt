@@ -1,0 +1,17 @@
+HloModule cluster_280__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.7, is_scheduled=true, entry_computation_layout={(f32[16<A>,1]{1,0})->f32[16<A>,1]{1,0}}
+
+%fused_computation (param_0.1: f32[16<A>,1]) -> f32[16<A>,1] {
+  %constant.1 = f32[] constant(1)
+  %broadcast.1 = f32[16<A>,1]{1,0} broadcast(%constant.1), dimensions={}
+  %param_0.1 = f32[16<A>,1]{1,0} parameter(0)
+  %negate.1 = f32[16<A>,1]{1,0} negate(%param_0.1)
+  %exponential.1 = f32[16<A>,1]{1,0} exponential(%negate.1)
+  %add.1 = f32[16<A>,1]{1,0} add(%broadcast.1, %exponential.1)
+  ROOT %divide.1 = f32[16<A>,1]{1,0} divide(%broadcast.1, %add.1), metadata={op_type="Sigmoid" op_name="logits/Sigmoid"}
+}
+
+ENTRY %cluster_280__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.7 (arg0.1: f32[16<A>,1]) -> f32[16<A>,1] {
+  %arg0.1 = f32[16<A>,1]{1,0} parameter(0), parameter_replication={false}
+  ROOT %add_divide_fusion = f32[16<A>,1]{1,0} fusion(%arg0.1), kind=kLoop, calls=%fused_computation, metadata={op_type="Sigmoid" op_name="logits/Sigmoid"}
+}
+

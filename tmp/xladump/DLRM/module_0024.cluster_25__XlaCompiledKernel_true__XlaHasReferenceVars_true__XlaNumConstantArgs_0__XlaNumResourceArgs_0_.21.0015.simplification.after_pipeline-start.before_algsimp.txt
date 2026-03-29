@@ -1,0 +1,8 @@
+HloModule cluster_25__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.21, entry_computation_layout={(s64[2]{0})->s64[2]{0}}
+
+ENTRY %cluster_25__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.21 (arg0.1: s64[2]) -> s64[2] {
+  %arg0.1 = s64[2]{0} parameter(0), parameter_replication={false}
+  %slice.3 = s64[2]{0} slice(%arg0.1), slice={[0:2]}, metadata={op_type="Slice" op_name="input_layer/sparse_input_layer/input_layer/C11_embedding/C11_embedding_weights/Slice" source_file="dummy_file_name" source_line=10}
+  ROOT %concatenate.17 = s64[2]{0} concatenate(%slice.3), dimensions={0}, metadata={op_type="Pack" op_name="input_layer/sparse_input_layer/input_layer/C11_embedding/C11_embedding_weights/Cast/x" source_file="dummy_file_name" source_line=10}
+}
+

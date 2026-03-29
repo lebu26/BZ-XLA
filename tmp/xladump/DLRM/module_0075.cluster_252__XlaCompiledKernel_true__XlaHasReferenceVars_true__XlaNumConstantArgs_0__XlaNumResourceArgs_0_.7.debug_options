@@ -1,0 +1,4 @@
+xla_cpu_use_thunk_runtime: false
+xla_dump_to: "./tmp/xladump/DLRM"
+xla_dump_hlo_pass_re: ".*"
+xla_dump_hlo_as_text: true

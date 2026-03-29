@@ -1,0 +1,29 @@
+node {
+  name: "cluster_1/group_deps"
+  op: "NoOp"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_XlaAlreadyClustered"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "_XlaCluster"
+    value {
+      s: "cluster_1"
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+      }
+    }
+  }
+}
+library {
+}
+versions {
+  producer: 134
+}

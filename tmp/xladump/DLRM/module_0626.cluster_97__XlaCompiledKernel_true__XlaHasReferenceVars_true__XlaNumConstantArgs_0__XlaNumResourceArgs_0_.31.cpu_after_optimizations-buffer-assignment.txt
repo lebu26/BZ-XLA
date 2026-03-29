@@ -1,0 +1,164 @@
+BufferAssignment:
+allocation 0: size 832, output shape is |f32[16<A>,13]|, maybe-live-out:
+ value: <13 concatenate.27 @0> (size=832,offset=0): f32[16<A>,13]{1,0}
+allocation 1: size 64, parameter 0, shape |f32[16<A>,1]| at ShapeIndex {}:
+ value: <0 arg0.1 @0> (size=64,offset=0): f32[16<A>,1]{1,0}
+allocation 2: size 64, parameter 1, shape |f32[16<A>,1]| at ShapeIndex {}:
+ value: <1 arg1.2 @0> (size=64,offset=0): f32[16<A>,1]{1,0}
+allocation 3: size 64, parameter 2, shape |f32[16<A>,1]| at ShapeIndex {}:
+ value: <2 arg2.3 @0> (size=64,offset=0): f32[16<A>,1]{1,0}
+allocation 4: size 64, parameter 3, shape |f32[16<A>,1]| at ShapeIndex {}:
+ value: <3 arg3.4 @0> (size=64,offset=0): f32[16<A>,1]{1,0}
+allocation 5: size 64, parameter 4, shape |f32[16<A>,1]| at ShapeIndex {}:
+ value: <4 arg4.5 @0> (size=64,offset=0): f32[16<A>,1]{1,0}
+allocation 6: size 64, parameter 5, shape |f32[16<A>,1]| at ShapeIndex {}:
+ value: <5 arg5.6 @0> (size=64,offset=0): f32[16<A>,1]{1,0}
+allocation 7: size 64, parameter 6, shape |f32[16<A>,1]| at ShapeIndex {}:
+ value: <6 arg6.7 @0> (size=64,offset=0): f32[16<A>,1]{1,0}
+allocation 8: size 64, parameter 7, shape |f32[16<A>,1]| at ShapeIndex {}:
+ value: <7 arg7.8 @0> (size=64,offset=0): f32[16<A>,1]{1,0}
+allocation 9: size 64, parameter 8, shape |f32[16<A>,1]| at ShapeIndex {}:
+ value: <8 arg8.9 @0> (size=64,offset=0): f32[16<A>,1]{1,0}
+allocation 10: size 64, parameter 9, shape |f32[16<A>,1]| at ShapeIndex {}:
+ value: <9 arg9.10 @0> (size=64,offset=0): f32[16<A>,1]{1,0}
+allocation 11: size 64, parameter 10, shape |f32[16<A>,1]| at ShapeIndex {}:
+ value: <10 arg10.11 @0> (size=64,offset=0): f32[16<A>,1]{1,0}
+allocation 12: size 64, parameter 11, shape |f32[16<A>,1]| at ShapeIndex {}:
+ value: <11 arg11.12 @0> (size=64,offset=0): f32[16<A>,1]{1,0}
+allocation 13: size 64, parameter 12, shape |f32[16<A>,1]| at ShapeIndex {}:
+ value: <12 arg12.13 @0> (size=64,offset=0): f32[16<A>,1]{1,0}
+
+Total bytes used: 1664 (1.6KiB)
+
+Used values:
+<0 arg0.1 @0>
+ positions:
+  arg0.1
+ uses:
+  concatenate.27, operand 0
+ from instruction: %arg0.1 = f32[16<A>,1]{1,0} parameter(0), parameter_replication={false}
+<1 arg1.2 @0>
+ positions:
+  arg1.2
+ uses:
+  concatenate.27, operand 1
+ from instruction: %arg1.2 = f32[16<A>,1]{1,0} parameter(1), parameter_replication={false}
+<2 arg2.3 @0>
+ positions:
+  arg2.3
+ uses:
+  concatenate.27, operand 2
+ from instruction: %arg2.3 = f32[16<A>,1]{1,0} parameter(2), parameter_replication={false}
+<3 arg3.4 @0>
+ positions:
+  arg3.4
+ uses:
+  concatenate.27, operand 3
+ from instruction: %arg3.4 = f32[16<A>,1]{1,0} parameter(3), parameter_replication={false}
+<4 arg4.5 @0>
+ positions:
+  arg4.5
+ uses:
+  concatenate.27, operand 4
+ from instruction: %arg4.5 = f32[16<A>,1]{1,0} parameter(4), parameter_replication={false}
+<5 arg5.6 @0>
+ positions:
+  arg5.6
+ uses:
+  concatenate.27, operand 5
+ from instruction: %arg5.6 = f32[16<A>,1]{1,0} parameter(5), parameter_replication={false}
+<6 arg6.7 @0>
+ positions:
+  arg6.7
+ uses:
+  concatenate.27, operand 6
+ from instruction: %arg6.7 = f32[16<A>,1]{1,0} parameter(6), parameter_replication={false}
+<7 arg7.8 @0>
+ positions:
+  arg7.8
+ uses:
+  concatenate.27, operand 7
+ from instruction: %arg7.8 = f32[16<A>,1]{1,0} parameter(7), parameter_replication={false}
+<8 arg8.9 @0>
+ positions:
+  arg8.9
+ uses:
+  concatenate.27, operand 8
+ from instruction: %arg8.9 = f32[16<A>,1]{1,0} parameter(8), parameter_replication={false}
+<9 arg9.10 @0>
+ positions:
+  arg9.10
+ uses:
+  concatenate.27, operand 9
+ from instruction: %arg9.10 = f32[16<A>,1]{1,0} parameter(9), parameter_replication={false}
+<10 arg10.11 @0>
+ positions:
+  arg10.11
+ uses:
+  concatenate.27, operand 10
+ from instruction: %arg10.11 = f32[16<A>,1]{1,0} parameter(10), parameter_replication={false}
+<11 arg11.12 @0>
+ positions:
+  arg11.12
+ uses:
+  concatenate.27, operand 11
+ from instruction: %arg11.12 = f32[16<A>,1]{1,0} parameter(11), parameter_replication={false}
+<12 arg12.13 @0>
+ positions:
+  arg12.13
+ uses:
+  concatenate.27, operand 12
+ from instruction: %arg12.13 = f32[16<A>,1]{1,0} parameter(12), parameter_replication={false}
+<13 concatenate.27 @0>
+ positions:
+  concatenate.27
+ uses:
+ from instruction: %concatenate.27 = f32[16<A>,13]{1,0} concatenate(%arg0.1, %arg1.2, %arg2.3, %arg3.4, %arg4.5, /*index=5*/%arg5.6, %arg6.7, %arg7.8, %arg8.9, %arg9.10, /*index=10*/%arg10.11, %arg11.12, %arg12.13), dimensions={1}, metadata={op_type="ConcatV2" op_name="input_layer/dense_input_layer/input_layer/concat" source_file="dummy_file_name" source_line=10}
+
+
+HloLiveRange (max 14):
+  InstructionSequence:
+    0:arg0.1
+    1:arg1.2
+    2:arg2.3
+    3:arg3.4
+    4:arg4.5
+    5:arg5.6
+    6:arg6.7
+    7:arg7.8
+    8:arg8.9
+    9:arg9.10
+    10:arg10.11
+    11:arg11.12
+    12:arg12.13
+    13:concatenate.27
+  BufferLiveRange:
+    arg0.1{}:0-14
+    arg1.2{}:0-14
+    arg2.3{}:0-14
+    arg3.4{}:0-14
+    arg4.5{}:0-14
+    arg5.6{}:0-14
+    arg6.7{}:0-14
+    arg7.8{}:0-14
+    arg8.9{}:0-14
+    arg9.10{}:0-14
+    arg10.11{}:0-14
+    arg11.12{}:0-14
+    arg12.13{}:0-14
+    concatenate.27{}:13-14
+  Live ranges at 13 (peak):
+    concatenate.27{}: 832 bytes (cumulative: 832 bytes)
+    arg0.1{}: 64 bytes (cumulative: 896 bytes)
+    arg1.2{}: 64 bytes (cumulative: 960 bytes)
+    arg10.11{}: 64 bytes (cumulative: 1024 bytes)
+    arg11.12{}: 64 bytes (cumulative: 1088 bytes)
+    arg12.13{}: 64 bytes (cumulative: 1152 bytes)
+    arg2.3{}: 64 bytes (cumulative: 1216 bytes)
+    arg3.4{}: 64 bytes (cumulative: 1280 bytes)
+    arg4.5{}: 64 bytes (cumulative: 1344 bytes)
+    arg5.6{}: 64 bytes (cumulative: 1408 bytes)
+    arg6.7{}: 64 bytes (cumulative: 1472 bytes)
+    arg7.8{}: 64 bytes (cumulative: 1536 bytes)
+    arg8.9{}: 64 bytes (cumulative: 1600 bytes)
+    arg9.10{}: 64 bytes (cumulative: 1664 bytes)

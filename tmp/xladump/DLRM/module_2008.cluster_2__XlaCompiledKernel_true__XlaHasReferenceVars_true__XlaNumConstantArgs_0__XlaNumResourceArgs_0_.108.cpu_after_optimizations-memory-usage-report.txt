@@ -1,0 +1,96 @@
+Total bytes used: 56540 (55.2KiB)
+
+Allocations sorted by size:
+
+cumulative_size; total_size - cumulative_size; allocation
+------------------------------------------------------------------------------
+   27.0KiB( 49%);    28.2KiB; allocation 0: size 27.0KiB, output shape is |f32[16<A>,432]|, maybe-live-out:
+   28.1KiB( 51%);    27.2KiB; allocation 37: size 1.1KiB, preallocated-temp:
+   29.1KiB( 53%);    26.2KiB; allocation 1: size 1.0KiB, parameter 0, shape |f32[16<A>,16]| at ShapeIndex {}:
+   30.1KiB( 54%);    25.2KiB; allocation 2: size 1.0KiB, parameter 3, shape |f32[16<A>,16]| at ShapeIndex {}:
+   31.1KiB( 56%);    24.2KiB; allocation 3: size 1.0KiB, parameter 4, shape |f32[16<A>,16]| at ShapeIndex {}:
+   32.1KiB( 58%);    23.2KiB; allocation 4: size 1.0KiB, parameter 5, shape |f32[16<A>,16]| at ShapeIndex {}:
+   33.1KiB( 60%);    22.2KiB; allocation 5: size 1.0KiB, parameter 6, shape |f32[16<A>,16]| at ShapeIndex {}:
+   34.1KiB( 62%);    21.2KiB; allocation 6: size 1.0KiB, parameter 7, shape |f32[16<A>,16]| at ShapeIndex {}:
+   35.1KiB( 64%);    20.2KiB; allocation 7: size 1.0KiB, parameter 8, shape |f32[16<A>,16]| at ShapeIndex {}:
+   36.1KiB( 65%);    19.2KiB; allocation 8: size 1.0KiB, parameter 9, shape |f32[16<A>,16]| at ShapeIndex {}:
+   37.1KiB( 67%);    18.2KiB; allocation 9: size 1.0KiB, parameter 10, shape |f32[16<A>,16]| at ShapeIndex {}:
+   38.1KiB( 69%);    17.2KiB; allocation 10: size 1.0KiB, parameter 11, shape |f32[16<A>,16]| at ShapeIndex {}:
+   39.1KiB( 71%);    16.2KiB; allocation 11: size 1.0KiB, parameter 12, shape |f32[16<A>,16]| at ShapeIndex {}:
+   40.1KiB( 73%);    15.2KiB; allocation 12: size 1.0KiB, parameter 13, shape |f32[16<A>,16]| at ShapeIndex {}:
+   41.1KiB( 74%);    14.2KiB; allocation 13: size 1.0KiB, parameter 14, shape |f32[16<A>,16]| at ShapeIndex {}:
+   42.1KiB( 76%);    13.2KiB; allocation 14: size 1.0KiB, parameter 15, shape |f32[16<A>,16]| at ShapeIndex {}:
+   43.1KiB( 78%);    12.2KiB; allocation 15: size 1.0KiB, parameter 16, shape |f32[16<A>,16]| at ShapeIndex {}:
+   44.1KiB( 80%);    11.2KiB; allocation 16: size 1.0KiB, parameter 17, shape |f32[16<A>,16]| at ShapeIndex {}:
+   45.1KiB( 82%);    10.2KiB; allocation 17: size 1.0KiB, parameter 18, shape |f32[16<A>,16]| at ShapeIndex {}:
+   46.1KiB( 83%);     9.2KiB; allocation 18: size 1.0KiB, parameter 19, shape |f32[16<A>,16]| at ShapeIndex {}:
+   47.1KiB( 85%);     8.2KiB; allocation 19: size 1.0KiB, parameter 20, shape |f32[16<A>,16]| at ShapeIndex {}:
+   48.1KiB( 87%);     7.2KiB; allocation 20: size 1.0KiB, parameter 21, shape |f32[16<A>,16]| at ShapeIndex {}:
+   49.1KiB( 89%);     6.2KiB; allocation 21: size 1.0KiB, parameter 22, shape |f32[16<A>,16]| at ShapeIndex {}:
+   50.1KiB( 91%);     5.2KiB; allocation 22: size 1.0KiB, parameter 23, shape |f32[16<A>,16]| at ShapeIndex {}:
+   51.1KiB( 92%);     4.2KiB; allocation 23: size 1.0KiB, parameter 24, shape |f32[16<A>,16]| at ShapeIndex {}:
+   52.1KiB( 94%);     3.2KiB; allocation 24: size 1.0KiB, parameter 25, shape |f32[16<A>,16]| at ShapeIndex {}:
+   53.1KiB( 96%);     2.2KiB; allocation 25: size 1.0KiB, parameter 26, shape |f32[16<A>,16]| at ShapeIndex {}:
+   54.1KiB( 98%);     1.2KiB; allocation 26: size 1.0KiB, parameter 27, shape |f32[16<A>,16]| at ShapeIndex {}:
+   55.1KiB(100%);       156B; allocation 27: size 1.0KiB, parameter 28, shape |f32[16<A>,16]| at ShapeIndex {}:
+   55.1KiB(100%);        92B; allocation 28: size 64B, parameter 2, shape |f32[16]| at ShapeIndex {}:
+   55.2KiB(100%);        28B; allocation 29: size 64B, parameter 1, shape |f32[16]| at ShapeIndex {}:
+   55.2KiB(100%);        24B; allocation 30: size 4B, constant:
+   55.2KiB(100%);        20B; allocation 31: size 4B, thread-local:
+   55.2KiB(100%);        16B; allocation 32: size 4B, thread-local:
+   55.2KiB(100%);        12B; allocation 33: size 4B, thread-local:
+   55.2KiB(100%);         8B; allocation 34: size 4B, thread-local:
+   55.2KiB(100%);         4B; allocation 35: size 4B, thread-local:
+   55.2KiB(100%);         0B; allocation 36: size 4B, thread-local:
+
+
+Allocations sorted by size with their values:
+allocation 0: size 27.0KiB, output shape is |f32[16<A>,432]|, maybe-live-out:
+
+	cumulative_size;       size;       offset; used_by_n_values; shapes_list
+	------------------------------------------------------------
+	  27.0KiB(100%);    27.0KiB;            0;                2; f32[16<A>,432], f32[16]
+
+allocation 37: size 1.1KiB, preallocated-temp:
+
+	cumulative_size;       size;       offset; used_by_n_values; shapes_list
+	------------------------------------------------------------
+	   1.0KiB( 94%);     1.0KiB;            0;                2; f32[16<A>,16], s32[]
+	   1.1KiB(100%);        64B;         1024;                1; f32[16]
+
+allocation 1: size 1.0KiB, parameter 0, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 2: size 1.0KiB, parameter 3, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 3: size 1.0KiB, parameter 4, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 4: size 1.0KiB, parameter 5, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 5: size 1.0KiB, parameter 6, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 6: size 1.0KiB, parameter 7, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 7: size 1.0KiB, parameter 8, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 8: size 1.0KiB, parameter 9, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 9: size 1.0KiB, parameter 10, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 10: size 1.0KiB, parameter 11, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 11: size 1.0KiB, parameter 12, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 12: size 1.0KiB, parameter 13, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 13: size 1.0KiB, parameter 14, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 14: size 1.0KiB, parameter 15, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 15: size 1.0KiB, parameter 16, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 16: size 1.0KiB, parameter 17, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 17: size 1.0KiB, parameter 18, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 18: size 1.0KiB, parameter 19, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 19: size 1.0KiB, parameter 20, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 20: size 1.0KiB, parameter 21, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 21: size 1.0KiB, parameter 22, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 22: size 1.0KiB, parameter 23, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 23: size 1.0KiB, parameter 24, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 24: size 1.0KiB, parameter 25, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 25: size 1.0KiB, parameter 26, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 26: size 1.0KiB, parameter 27, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 27: size 1.0KiB, parameter 28, shape |f32[16<A>,16]| at ShapeIndex {}:
+allocation 28: size 64B, parameter 2, shape |f32[16]| at ShapeIndex {}:
+allocation 29: size 64B, parameter 1, shape |f32[16]| at ShapeIndex {}:
+allocation 30: size 4B, constant:
+allocation 31: size 4B, thread-local:
+allocation 32: size 4B, thread-local:
+allocation 33: size 4B, thread-local:
+allocation 34: size 4B, thread-local:
+allocation 35: size 4B, thread-local:
+allocation 36: size 4B, thread-local:

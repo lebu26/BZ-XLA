@@ -1,0 +1,25 @@
+HloModule cluster_9__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.21, entry_computation_layout={(f32[16<A>]{0})->f32[16<A>,1]{1,0}}
+
+ENTRY %cluster_9__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.21 (arg0.1: f32[16<A>]) -> f32[16<A>,1] {
+  %constant.4 = s32[] constant(16), frontend_attributes={dynamic_constant_expr="variable_id: 1",dynamic_constant_index="0"}, metadata={op_type="Shape" op_name="input_layer/dense_input_layer/input_layer/I11/Shape" source_file="dummy_file_name" source_line=10}
+  %convert.5 = s32[] convert(%constant.4), metadata={op_type="Shape" op_name="input_layer/dense_input_layer/input_layer/I11/Shape" source_file="dummy_file_name" source_line=10}
+  %broadcast.6 = s32[1]{0} broadcast(%convert.5), dimensions={}, metadata={op_type="Shape" op_name="input_layer/dense_input_layer/input_layer/I11/Shape" source_file="dummy_file_name" source_line=10}
+  %constant.7 = s32[] constant(1), metadata={op_type="Shape" op_name="input_layer/dense_input_layer/input_layer/I11/Shape" source_file="dummy_file_name" source_line=10}
+  %convert.8 = s32[] convert(%constant.7), metadata={op_type="Shape" op_name="input_layer/dense_input_layer/input_layer/I11/Shape" source_file="dummy_file_name" source_line=10}
+  %broadcast.9 = s32[1]{0} broadcast(%convert.8), dimensions={}, metadata={op_type="Shape" op_name="input_layer/dense_input_layer/input_layer/I11/Shape" source_file="dummy_file_name" source_line=10}
+  %concatenate.10 = s32[2]{0} concatenate(%broadcast.6, %broadcast.9), dimensions={0}, metadata={op_type="Shape" op_name="input_layer/dense_input_layer/input_layer/I11/Shape" source_file="dummy_file_name" source_line=10}
+  %slice.11 = s32[1]{0} slice(%concatenate.10), slice={[0:1]}, metadata={op_type="StridedSlice" op_name="input_layer/dense_input_layer/input_layer/I11/strided_slice" source_file="dummy_file_name" source_line=10}
+  %reshape.12 = s32[] reshape(%slice.11), metadata={op_type="StridedSlice" op_name="input_layer/dense_input_layer/input_layer/I11/strided_slice" source_file="dummy_file_name" source_line=10}
+  %reshape.14 = s32[1]{0} reshape(%reshape.12), metadata={op_type="Pack" op_name="input_layer/dense_input_layer/input_layer/I11/Reshape/shape" source_file="dummy_file_name" source_line=10}
+  %constant.13 = s32[] constant(1), metadata={op_type="Pack" op_name="input_layer/dense_input_layer/input_layer/I11/Reshape/shape" source_file="dummy_file_name" source_line=10}
+  %reshape.15 = s32[1]{0} reshape(%constant.13), metadata={op_type="Pack" op_name="input_layer/dense_input_layer/input_layer/I11/Reshape/shape" source_file="dummy_file_name" source_line=10}
+  %concatenate.16 = s32[2]{0} concatenate(%reshape.14, %reshape.15), dimensions={0}, metadata={op_type="Pack" op_name="input_layer/dense_input_layer/input_layer/I11/Reshape/shape" source_file="dummy_file_name" source_line=10}
+  %arg0.1 = f32[16<A>]{0} parameter(0), parameter_replication={false}
+  %reshape.2 = f32[16<A>]{0} reshape(%arg0.1)
+  %reshape.3 = f32[16<A>,1]{1,0} reshape(%reshape.2), metadata={op_type="ExpandDims" op_name="input_layer/dense_input_layer/input_layer/I11/ExpandDims" source_file="dummy_file_name" source_line=10}
+  %reshape.17 = f32[16<A>,1]{1,0} reshape(%reshape.3), metadata={op_type="Reshape" op_name="input_layer/dense_input_layer/input_layer/I11/Reshape" source_file="dummy_file_name" source_line=10}
+  %reshape.18 = f32[16<A>,1]{1,0} reshape(%reshape.17), metadata={op_name="XLA_Retvals"}
+  %tuple.19 = (f32[16<A>,1]{1,0}) tuple(%reshape.18), metadata={op_name="XLA_Retvals"}
+  ROOT %get-tuple-element.20 = f32[16<A>,1]{1,0} get-tuple-element(%tuple.19), index=0, metadata={op_name="XLA_Retvals"}
+}
+

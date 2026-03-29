@@ -1,0 +1,11 @@
+Total bytes used: 0 (0B)
+
+Allocations sorted by size:
+
+cumulative_size; total_size - cumulative_size; allocation
+------------------------------------------------------------------------------
+        0B(nan%);         0B; allocation 0: size 0B, output shape is |()|, maybe-live-out:
+
+
+Allocations sorted by size with their values:
+allocation 0: size 0B, output shape is |()|, maybe-live-out:

@@ -1,0 +1,43 @@
+BufferAssignment:
+allocation 0: size 128, output shape is |s64[16<A>]|, maybe-live-out:
+ value: <2 gather.5 @0> (size=128,offset=0): s64[16<A>]{0}
+allocation 1: size 128, parameter 0, shape |s64[16<A>]| at ShapeIndex {}:
+ value: <0 arg0.1 @0> (size=128,offset=0): s64[16<A>]{0}
+allocation 2: size 128, parameter 1, shape |s64[16<A>]| at ShapeIndex {}:
+ value: <1 arg1.2 @0> (size=128,offset=0): s64[16<A>]{0}
+
+Total bytes used: 384 (384B)
+
+Used values:
+<0 arg0.1 @0>
+ positions:
+  arg0.1
+ uses:
+  gather.5, operand 0
+ from instruction: %arg0.1 = s64[16<A>]{0} parameter(0), parameter_replication={false}
+<1 arg1.2 @0>
+ positions:
+  arg1.2
+ uses:
+  gather.5, operand 1
+ from instruction: %arg1.2 = s64[16<A>]{0} parameter(1), parameter_replication={false}
+<2 gather.5 @0>
+ positions:
+  gather.5
+ uses:
+ from instruction: %gather.5 = s64[16<A>]{0} gather(%arg0.1, %arg1.2), offset_dims={}, collapsed_slice_dims={0}, start_index_map={0}, index_vector_dim=1, slice_sizes={1}, metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/GatherV2_2" source_file="dummy_file_name" source_line=10}
+
+
+HloLiveRange (max 3):
+  InstructionSequence:
+    0:arg0.1
+    1:arg1.2
+    2:gather.5
+  BufferLiveRange:
+    arg0.1{}:0-3
+    arg1.2{}:0-3
+    gather.5{}:2-3
+  Live ranges at 2 (peak):
+    arg0.1{}: 128 bytes (cumulative: 128 bytes)
+    arg1.2{}: 128 bytes (cumulative: 256 bytes)
+    gather.5{}: 128 bytes (cumulative: 384 bytes)

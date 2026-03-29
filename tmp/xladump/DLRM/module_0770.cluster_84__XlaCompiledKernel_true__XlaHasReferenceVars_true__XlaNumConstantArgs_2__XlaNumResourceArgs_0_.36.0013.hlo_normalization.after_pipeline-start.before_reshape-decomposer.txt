@@ -1,0 +1,12 @@
+HloModule cluster_84__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_2__XlaNumResourceArgs_0_.36, entry_computation_layout={(f32[16<A>,16]{1,0}, pred[16<A>,1]{1,0})->f32[16<A>,16]{1,0}}
+
+ENTRY %cluster_84__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_2__XlaNumResourceArgs_0_.36 (arg0.1: f32[16<A>,16], arg1.2: pred[16<A>,1]) -> f32[16<A>,16] {
+  %arg1.2 = pred[16<A>,1]{1,0} parameter(1), parameter_replication={false}
+  %reshape.20 = pred[16<A>]{0} reshape(%arg1.2), metadata={op_type="Tile" op_name="input_layer/sparse_input_layer/input_layer/C5_embedding/C5_embedding_weights/Tile" source_file="dummy_file_name" source_line=10}
+  %broadcast.21 = pred[16<A>,16]{1,0} broadcast(%reshape.20), dimensions={0}, metadata={op_type="Tile" op_name="input_layer/sparse_input_layer/input_layer/C5_embedding/C5_embedding_weights/Tile" source_file="dummy_file_name" source_line=10}
+  %constant.7 = f32[] constant(0), metadata={op_type="ZerosLike" op_name="input_layer/sparse_input_layer/input_layer/C5_embedding/C5_embedding_weights/zeros_like" source_file="dummy_file_name" source_line=10}
+  %broadcast.8 = f32[16<A>,16]{1,0} broadcast(%constant.7), dimensions={}, metadata={op_type="ZerosLike" op_name="input_layer/sparse_input_layer/input_layer/C5_embedding/C5_embedding_weights/zeros_like" source_file="dummy_file_name" source_line=10}
+  %arg0.1 = f32[16<A>,16]{1,0} parameter(0), parameter_replication={false}
+  ROOT %select.22 = f32[16<A>,16]{1,0} select(%broadcast.21, %broadcast.8, %arg0.1), metadata={op_type="Select" op_name="input_layer/sparse_input_layer/input_layer/C5_embedding/C5_embedding_weights" source_file="dummy_file_name" source_line=10}
+}
+

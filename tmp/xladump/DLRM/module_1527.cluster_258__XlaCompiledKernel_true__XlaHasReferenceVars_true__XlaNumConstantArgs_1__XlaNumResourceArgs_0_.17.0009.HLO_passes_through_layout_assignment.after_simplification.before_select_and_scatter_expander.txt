@@ -1,0 +1,6 @@
+HloModule cluster_258__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_1__XlaNumResourceArgs_0_.17, entry_computation_layout={(f32[16<A>,16]{1,0})->f32[16<A>,16]{1,0}}
+
+ENTRY %cluster_258__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_1__XlaNumResourceArgs_0_.17 (arg0.1: f32[16<A>,16]) -> f32[16<A>,16] {
+  ROOT %arg0.1 = f32[16<A>,16]{1,0} parameter(0), parameter_replication={false}, metadata={op_name="XLA_Retvals"}
+}
+

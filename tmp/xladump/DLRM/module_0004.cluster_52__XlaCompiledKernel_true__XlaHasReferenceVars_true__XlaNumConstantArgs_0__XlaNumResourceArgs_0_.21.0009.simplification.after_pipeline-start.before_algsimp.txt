@@ -1,0 +1,23 @@
+HloModule cluster_52__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.21, entry_computation_layout={(s64[2]{0})->s64[2]{0}}
+
+ENTRY %cluster_52__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.21 (arg0.1: s64[2]) -> s64[2] {
+  %arg0.1 = s64[2]{0} parameter(0), parameter_replication={false}
+  %slice.5 = s64[1]{0} slice(%arg0.1), slice={[0:1]}, metadata={op_type="Slice" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/Slice" source_file="dummy_file_name" source_line=10}
+  %reshape.15 = s64[1]{0} reshape(%slice.5), metadata={op_type="Pack" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/Cast/x" source_file="dummy_file_name" source_line=10}
+  %constant.2 = pred[] constant(true), metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %slice.2 = s64[1]{0} slice(%arg0.1), slice={[1:2]}, metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %reshape.5 = s64[] reshape(%slice.2), metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %broadcast.2 = s64[] broadcast(%reshape.5), dimensions={}, metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %constant.4 = pred[] constant(true), metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %slice.1 = s64[1]{0} slice(%arg0.1), slice={[0:1]}, metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %reshape.4 = s64[] reshape(%slice.1), metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %broadcast.1 = s64[] broadcast(%reshape.4), dimensions={}, metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %slice = s64[1]{0} slice(%arg0.1), slice={[0:1]}, metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %reshape.3 = s64[] reshape(%slice), metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %broadcast = s64[] broadcast(%reshape.3), dimensions={}, metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %select = s64[] select(%constant.4, %broadcast.1, %broadcast), metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %select.1 = s64[] select(%constant.2, %broadcast.2, %select), metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %reshape.16 = s64[1]{0} reshape(%select.1), metadata={op_type="Pack" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/Cast/x" source_file="dummy_file_name" source_line=10}
+  ROOT %concatenate.17 = s64[2]{0} concatenate(%reshape.15, %reshape.16), dimensions={0}, metadata={op_type="Pack" op_name="input_layer/sparse_input_layer/input_layer/C1_embedding/C1_embedding_weights/Cast/x" source_file="dummy_file_name" source_line=10}
+}
+

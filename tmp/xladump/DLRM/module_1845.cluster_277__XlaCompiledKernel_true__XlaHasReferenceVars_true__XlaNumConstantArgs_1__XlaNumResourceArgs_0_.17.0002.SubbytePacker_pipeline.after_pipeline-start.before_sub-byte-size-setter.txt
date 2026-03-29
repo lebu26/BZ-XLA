@@ -1,0 +1,11 @@
+HloModule cluster_277__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_1__XlaNumResourceArgs_0_.17, entry_computation_layout={(f32[16<A>,16]{1,0})->f32[16<A>,16]{1,0}}
+
+ENTRY %cluster_277__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_1__XlaNumResourceArgs_0_.17 (arg0.1: f32[16<A>,16]) -> f32[16<A>,16] {
+  %arg0.1 = f32[16<A>,16]{1,0} parameter(0), parameter_replication={false}
+  %reshape.2 = f32[16<A>,16]{1,0} reshape(%arg0.1)
+  %reshape.13 = f32[16<A>,16]{1,0} reshape(%reshape.2), metadata={op_type="Reshape" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/Reshape" source_file="dummy_file_name" source_line=10}
+  %reshape.14 = f32[16<A>,16]{1,0} reshape(%reshape.13), metadata={op_name="XLA_Retvals"}
+  %tuple.15 = (f32[16<A>,16]{1,0}) tuple(%reshape.14), metadata={op_name="XLA_Retvals"}
+  ROOT %get-tuple-element.16 = f32[16<A>,16]{1,0} get-tuple-element(%tuple.15), index=0, metadata={op_name="XLA_Retvals"}
+}
+

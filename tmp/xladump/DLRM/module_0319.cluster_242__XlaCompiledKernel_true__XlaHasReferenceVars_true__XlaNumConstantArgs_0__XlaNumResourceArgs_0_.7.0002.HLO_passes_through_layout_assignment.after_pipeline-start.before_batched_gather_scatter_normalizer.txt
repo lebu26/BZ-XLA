@@ -1,0 +1,11 @@
+HloModule cluster_242__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.7, entry_computation_layout={(pred[16<A>]{0})->pred[16<A>,1]{1,0}}
+
+ENTRY %cluster_242__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.7 (arg0.1: pred[16<A>]) -> pred[16<A>,1] {
+  %arg0.1 = pred[16<A>]{0} parameter(0), parameter_replication={false}
+  %reshape.2 = pred[16<A>]{0} reshape(%arg0.1)
+  %reshape.3 = pred[16<A>,1]{1,0} reshape(%reshape.2), metadata={op_type="Reshape" op_name="input_layer/sparse_input_layer/input_layer/C3_embedding/C3_embedding_weights/Reshape_1" source_file="dummy_file_name" source_line=10}
+  %reshape.4 = pred[16<A>,1]{1,0} reshape(%reshape.3), metadata={op_name="XLA_Retvals"}
+  %tuple.5 = (pred[16<A>,1]{1,0}) tuple(%reshape.4), metadata={op_name="XLA_Retvals"}
+  ROOT %get-tuple-element.6 = pred[16<A>,1]{1,0} get-tuple-element(%tuple.5), index=0, metadata={op_name="XLA_Retvals"}
+}
+

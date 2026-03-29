@@ -1,0 +1,8 @@
+HloModule cluster_137__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.7, is_scheduled=true, entry_computation_layout={(s64[16<A>,1]{1,0})->s64[16<A>]{0}}
+
+ENTRY %cluster_137__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.7 (arg0.1: s64[16<A>,1]) -> s64[16<A>] {
+  %arg0.1 = s64[16<A>,1]{1,0} parameter(0), parameter_replication={false}
+  %bitcast = s64[16<A>]{0} bitcast(%arg0.1), metadata={op_type="Reshape" op_name="input_layer/sparse_input_layer/input_layer/C21_embedding/C21_embedding_weights/Reshape" source_file="dummy_file_name" source_line=10}
+  ROOT %copy = s64[16<A>]{0} copy(%bitcast)
+}
+

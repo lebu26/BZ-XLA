@@ -1,0 +1,18 @@
+HloModule cluster_90__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_2__XlaNumResourceArgs_0_.36, is_scheduled=true, entry_computation_layout={(f32[16<A>,16]{1,0}, pred[16<A>,1]{1,0})->f32[16<A>,16]{1,0}}
+
+%fused_computation (param_0.1: f32[16<A>,16], param_1.3: pred[16<A>,1]) -> f32[16<A>,16] {
+  %param_1.3 = pred[16<A>,1]{1,0} parameter(1)
+  %bitcast.1 = pred[16<A>]{0} bitcast(%param_1.3), metadata={op_type="Tile" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/Tile" source_file="dummy_file_name" source_line=10}
+  %broadcast.1 = pred[16<A>,16]{1,0} broadcast(%bitcast.1), dimensions={0}, metadata={op_type="Tile" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/Tile" source_file="dummy_file_name" source_line=10}
+  %constant.0 = f32[] constant(0), metadata={op_type="ZerosLike" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/zeros_like" source_file="dummy_file_name" source_line=10}
+  %broadcast.0 = f32[16<A>,16]{1,0} broadcast(%constant.0), dimensions={}, metadata={op_type="ZerosLike" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/zeros_like" source_file="dummy_file_name" source_line=10}
+  %param_0.1 = f32[16<A>,16]{1,0} parameter(0)
+  ROOT %select.0 = f32[16<A>,16]{1,0} select(%broadcast.1, %broadcast.0, %param_0.1), metadata={op_type="Select" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights" source_file="dummy_file_name" source_line=10}
+}
+
+ENTRY %cluster_90__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_2__XlaNumResourceArgs_0_.36 (arg0.1: f32[16<A>,16], arg1.2: pred[16<A>,1]) -> f32[16<A>,16] {
+  %arg0.1 = f32[16<A>,16]{1,0} parameter(0), parameter_replication={false}
+  %arg1.2 = pred[16<A>,1]{1,0} parameter(1), parameter_replication={false}
+  ROOT %broadcast_select_fusion = f32[16<A>,16]{1,0} fusion(%arg0.1, %arg1.2), kind=kLoop, calls=%fused_computation, metadata={op_type="Select" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights" source_file="dummy_file_name" source_line=10}
+}
+

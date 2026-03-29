@@ -1,0 +1,13 @@
+HloModule cluster_181__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_1__XlaNumResourceArgs_0_.9, entry_computation_layout={(s64[16<A>]{0}, s64[16<A>]{0})->s64[16<A>]{0}}
+
+ENTRY %cluster_181__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_1__XlaNumResourceArgs_0_.9 (arg0.1: s64[16<A>], arg1.2: s64[16<A>]) -> s64[16<A>] {
+  %arg0.1 = s64[16<A>]{0} parameter(0), parameter_replication={false}
+  %reshape.3 = s64[16<A>]{0} reshape(%arg0.1)
+  %arg1.2 = s64[16<A>]{0} parameter(1), parameter_replication={false}
+  %reshape.4 = s64[16<A>]{0} reshape(%arg1.2)
+  %gather.5 = s64[16<A>]{0} gather(%arg0.1, %arg1.2), offset_dims={}, collapsed_slice_dims={0}, start_index_map={0}, index_vector_dim=1, slice_sizes={1}, metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C24_embedding/C24_embedding_weights/GatherV2_2" source_file="dummy_file_name" source_line=10}
+  %reshape.6 = s64[16<A>]{0} reshape(%gather.5), metadata={op_name="XLA_Retvals"}
+  %tuple.7 = (s64[16<A>]{0}) tuple(%gather.5), metadata={op_name="XLA_Retvals"}
+  ROOT %get-tuple-element.8 = s64[16<A>]{0} get-tuple-element(%tuple.7), index=0, metadata={op_name="XLA_Retvals"}
+}
+

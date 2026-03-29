@@ -1,0 +1,7 @@
+HloModule cluster_204__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.7, entry_computation_layout={(pred[16<A>]{0})->pred[16<A>,1]{1,0}}
+
+ENTRY %cluster_204__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.7 (arg0.1: pred[16<A>]) -> pred[16<A>,1] {
+  %arg0.1 = pred[16<A>]{0} parameter(0), parameter_replication={false}
+  ROOT %bitcast = pred[16<A>,1]{1,0} bitcast(%arg0.1), metadata={op_type="Reshape" op_name="input_layer/sparse_input_layer/input_layer/C10_embedding/C10_embedding_weights/Reshape_1" source_file="dummy_file_name" source_line=10}
+}
+

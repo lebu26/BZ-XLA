@@ -1,0 +1,8 @@
+HloModule cluster_207__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.12, entry_computation_layout={(s64[16<A>,2]{1,0})->s64[16<A>]{0}}
+
+ENTRY %cluster_207__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.12 (arg0.1: s64[16<A>,2]) -> s64[16<A>] {
+  %arg0.1 = s64[16<A>,2]{1,0} parameter(0), parameter_replication={false}
+  %slice.7 = s64[16<A>,1]{1,0} slice(%arg0.1), slice={[0:16], [0:1]}, metadata={op_type="StridedSlice" op_name="input_layer/sparse_input_layer/input_layer/C12_embedding/C12_embedding_weights/embedding_lookup_sparse/strided_slice" source_file="dummy_file_name" source_line=10}
+  ROOT %bitcast = s64[16<A>]{0} bitcast(%slice.7), metadata={op_type="StridedSlice" op_name="input_layer/sparse_input_layer/input_layer/C12_embedding/C12_embedding_weights/embedding_lookup_sparse/strided_slice" source_file="dummy_file_name" source_line=10}
+}
+

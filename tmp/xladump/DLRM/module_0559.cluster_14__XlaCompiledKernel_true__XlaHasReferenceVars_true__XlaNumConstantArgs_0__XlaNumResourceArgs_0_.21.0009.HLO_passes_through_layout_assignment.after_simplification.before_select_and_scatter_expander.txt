@@ -1,0 +1,7 @@
+HloModule cluster_14__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.21, entry_computation_layout={(f32[16<A>]{0})->f32[16<A>,1]{1,0}}
+
+ENTRY %cluster_14__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.21 (arg0.1: f32[16<A>]) -> f32[16<A>,1] {
+  %arg0.1 = f32[16<A>]{0} parameter(0), parameter_replication={false}
+  ROOT %reshape.3 = f32[16<A>,1]{1,0} reshape(%arg0.1), metadata={op_type="ExpandDims" op_name="input_layer/dense_input_layer/input_layer/I4/ExpandDims" source_file="dummy_file_name" source_line=10}
+}
+

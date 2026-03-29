@@ -1,0 +1,27 @@
+HloModule cluster_91__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.21, entry_computation_layout={(s64[2]{0})->s64[2]{0}}
+
+%input_layer_sparse_input_layer_input_layer_C7_embedding_C7_embedding_weights_Prod-reduction.9 (x.10: s64[], y.11: s64[]) -> s64[] {
+  %x.10 = s64[] parameter(0)
+  %y.11 = s64[] parameter(1)
+  ROOT %multiply.12 = s64[] multiply(%x.10, %y.11)
+}
+
+ENTRY %cluster_91__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.21 (arg0.1: s64[2]) -> s64[2] {
+  %arg0.1 = s64[2]{0} parameter(0), parameter_replication={false}
+  %reshape.2 = s64[2]{0} reshape(%arg0.1)
+  %slice.5 = s64[1]{0} slice(%reshape.2), slice={[0:1]}, metadata={op_type="Slice" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/Slice" source_file="dummy_file_name" source_line=10}
+  %convert.6 = s64[1]{0} convert(%slice.5), metadata={op_type="Prod" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/Prod" source_file="dummy_file_name" source_line=10}
+  %constant.7 = s64[] constant(1), metadata={op_type="Prod" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/Prod" source_file="dummy_file_name" source_line=10}
+  %convert.8 = s64[] convert(%constant.7), metadata={op_type="Prod" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/Prod" source_file="dummy_file_name" source_line=10}
+  %reduce.13 = s64[] reduce(%convert.6, %convert.8), dimensions={0}, to_apply=%input_layer_sparse_input_layer_input_layer_C7_embedding_C7_embedding_weights_Prod-reduction.9, metadata={op_type="Prod" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/Prod" source_file="dummy_file_name" source_line=10}
+  %convert.14 = s64[] convert(%reduce.13), metadata={op_type="Prod" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/Prod" source_file="dummy_file_name" source_line=10}
+  %reshape.15 = s64[1]{0} reshape(%convert.14), metadata={op_type="Pack" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/Cast/x" source_file="dummy_file_name" source_line=10}
+  %constant.3 = s32[] constant(1), metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %gather.4 = s64[] gather(%reshape.2, %constant.3), offset_dims={}, collapsed_slice_dims={0}, start_index_map={0}, index_vector_dim=0, slice_sizes={1}, metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/GatherV2" source_file="dummy_file_name" source_line=10}
+  %reshape.16 = s64[1]{0} reshape(%gather.4), metadata={op_type="Pack" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/Cast/x" source_file="dummy_file_name" source_line=10}
+  %concatenate.17 = s64[2]{0} concatenate(%reshape.15, %reshape.16), dimensions={0}, metadata={op_type="Pack" op_name="input_layer/sparse_input_layer/input_layer/C7_embedding/C7_embedding_weights/Cast/x" source_file="dummy_file_name" source_line=10}
+  %reshape.18 = s64[2]{0} reshape(%concatenate.17), metadata={op_name="XLA_Retvals"}
+  %tuple.19 = (s64[2]{0}) tuple(%reshape.18), metadata={op_name="XLA_Retvals"}
+  ROOT %get-tuple-element.20 = s64[2]{0} get-tuple-element(%tuple.19), index=0, metadata={op_name="XLA_Retvals"}
+}
+

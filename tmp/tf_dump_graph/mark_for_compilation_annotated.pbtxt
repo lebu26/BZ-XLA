@@ -1,0 +1,8838 @@
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C18_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/global_step"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_INT64
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C10_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C19_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C1_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C20_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C21_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C22_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C23_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C24_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C25_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C26_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C2_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C11_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C3_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C4_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C5_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C6_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C7_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C8_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C9_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/logits/bias"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+          expressions {
+            constant_value: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 1
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/logits/kernel"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          dim {
+            size: 1
+          }
+          expressions {
+            constant_value: 256
+          }
+          expressions {
+            constant_value: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 256
+        }
+        dim {
+          size: 1
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/beta/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 512
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C12_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/gamma/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 512
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/moving_mean"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 512
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/moving_variance"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 512
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_0/bias/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 512
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_0/kernel/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 13
+          }
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 13
+          }
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 13
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 13
+        }
+        dim {
+          size: 512
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/beta/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 256
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/gamma/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 256
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moving_mean"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 256
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moving_variance"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 256
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_1/bias/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 256
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C13_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_1/kernel/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 512
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 512
+        }
+        dim {
+          size: 256
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/beta/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 64
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/gamma/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 64
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/moving_mean"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 64
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/moving_variance"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 64
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_2/bias/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 64
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_2/kernel/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          dim {
+            size: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 256
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 256
+        }
+        dim {
+          size: 64
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/beta/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/gamma/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moving_mean"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C14_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moving_variance"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_3/bias/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_3/kernel/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 64
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 64
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_top_layer/mlp_top_hiddenlayer_0/bias/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 512
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_top_layer/mlp_top_hiddenlayer_0/kernel/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 432
+          }
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 432
+          }
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 432
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 432
+        }
+        dim {
+          size: 512
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_top_layer/mlp_top_hiddenlayer_1/bias/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 256
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/mlp_top_layer/mlp_top_hiddenlayer_1/kernel/part_0"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 432
+          }
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 432
+          }
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 432
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 432
+        }
+        dim {
+          size: 256
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C15_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C16_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/input_layer/sparse_input_layer/input_layer/C17_embedding/embedding_weights"
+  op: "VariableV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "container"
+    value {
+      s: ""
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "shape"
+    value {
+      shape {
+        dim {
+          size: 10000
+        }
+        dim {
+          size: 16
+        }
+      }
+    }
+  }
+  attr {
+    key: "shared_name"
+    value {
+      s: ""
+    }
+  }
+}
+node {
+  name: "unclustered/save/RestoreV2/tensor_names"
+  op: "Const"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 57
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 57
+          }
+          expressions {
+            constant_value: 57
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "has_dynamic"
+    value {
+      b: false
+    }
+  }
+  attr {
+    key: "user_inferred_shape"
+    value {
+      shape {
+      }
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 57
+          }
+        }
+        string_val: "global_step"
+        string_val: "input_layer/sparse_input_layer/input_layer/C10_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C11_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C12_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C13_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C14_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C15_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C16_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C17_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C18_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C19_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C1_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C20_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C21_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C22_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C23_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C24_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C25_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C26_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C2_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C3_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C4_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C5_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C6_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C7_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C8_embedding/embedding_weights"
+        string_val: "input_layer/sparse_input_layer/input_layer/C9_embedding/embedding_weights"
+        string_val: "logits/bias"
+        string_val: "logits/kernel"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/beta"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/gamma"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/moving_mean"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/moving_variance"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_0/bias"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_0/kernel"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/beta"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/gamma"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moving_mean"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moving_variance"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_1/bias"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_1/kernel"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/beta"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/gamma"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/moving_mean"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/moving_variance"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_2/bias"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_2/kernel"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/beta"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/gamma"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moving_mean"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moving_variance"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_3/bias"
+        string_val: "mlp_bot_layer/mlp_bot_hiddenlayer_3/kernel"
+        string_val: "mlp_top_layer/mlp_top_hiddenlayer_0/bias"
+        string_val: "mlp_top_layer/mlp_top_hiddenlayer_0/kernel"
+        string_val: "mlp_top_layer/mlp_top_hiddenlayer_1/bias"
+        string_val: "mlp_top_layer/mlp_top_hiddenlayer_1/kernel"
+      }
+    }
+  }
+}
+node {
+  name: "unclustered/save/RestoreV2/shape_and_slices"
+  op: "Const"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 57
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 57
+          }
+          expressions {
+            constant_value: 57
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtype"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "has_dynamic"
+    value {
+      b: false
+    }
+  }
+  attr {
+    key: "user_inferred_shape"
+    value {
+      shape {
+      }
+    }
+  }
+  attr {
+    key: "value"
+    value {
+      tensor {
+        dtype: DT_STRING
+        tensor_shape {
+          dim {
+            size: 57
+          }
+        }
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: ""
+        string_val: "512 0,512"
+        string_val: "512 0,512"
+        string_val: ""
+        string_val: ""
+        string_val: "512 0,512"
+        string_val: "13 512 0,13:0,512"
+        string_val: "256 0,256"
+        string_val: "256 0,256"
+        string_val: ""
+        string_val: ""
+        string_val: "256 0,256"
+        string_val: "512 256 0,512:0,256"
+        string_val: "64 0,64"
+        string_val: "64 0,64"
+        string_val: ""
+        string_val: ""
+        string_val: "64 0,64"
+        string_val: "256 64 0,256:0,64"
+        string_val: "16 0,16"
+        string_val: "16 0,16"
+        string_val: ""
+        string_val: ""
+        string_val: "16 0,16"
+        string_val: "64 16 0,64:0,16"
+        string_val: "512 0,512"
+        string_val: "432 512 0,432:0,512"
+        string_val: "256 0,256"
+        string_val: "432 256 0,432:0,256"
+      }
+    }
+  }
+}
+node {
+  name: "unclustered/save/RestoreV2"
+  op: "RestoreV2"
+  input: "unclustered/_arg_save/Const_0_0"
+  input: "unclustered/save/RestoreV2/tensor_names"
+  input: "unclustered/save/RestoreV2/shape_and_slices"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          dim {
+            size: 512
+          }
+        }
+        shape {
+          dim {
+            size: 512
+          }
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          dim {
+            size: 512
+          }
+        }
+        shape {
+          dim {
+            size: 13
+          }
+          dim {
+            size: 512
+          }
+        }
+        shape {
+          dim {
+            size: 256
+          }
+        }
+        shape {
+          dim {
+            size: 256
+          }
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          dim {
+            size: 256
+          }
+        }
+        shape {
+          dim {
+            size: 512
+          }
+          dim {
+            size: 256
+          }
+        }
+        shape {
+          dim {
+            size: 64
+          }
+        }
+        shape {
+          dim {
+            size: 64
+          }
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          dim {
+            size: 64
+          }
+        }
+        shape {
+          dim {
+            size: 256
+          }
+          dim {
+            size: 64
+          }
+        }
+        shape {
+          dim {
+            size: 16
+          }
+        }
+        shape {
+          dim {
+            size: 16
+          }
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          unknown_rank: true
+        }
+        shape {
+          dim {
+            size: 16
+          }
+        }
+        shape {
+          dim {
+            size: 64
+          }
+          dim {
+            size: 16
+          }
+        }
+        shape {
+          dim {
+            size: 512
+          }
+        }
+        shape {
+          dim {
+            size: 432
+          }
+          dim {
+            size: 512
+          }
+        }
+        shape {
+          dim {
+            size: 256
+          }
+        }
+        shape {
+          dim {
+            size: 432
+          }
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 1
+          }
+          expressions {
+            constant_value: 1
+          }
+        }
+        shape {
+          dim {
+            size: 256
+          }
+          dim {
+            size: 1
+          }
+          expressions {
+            constant_value: 256
+          }
+          expressions {
+            constant_value: 1
+          }
+        }
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+        shape {
+          dim {
+            size: 13
+          }
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 13
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+        shape {
+          dim {
+            size: 512
+          }
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 512
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+        shape {
+          dim {
+            size: 256
+          }
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 256
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 64
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 64
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+        shape {
+          dim {
+            size: 432
+          }
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 432
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+        shape {
+          dim {
+            size: 432
+          }
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 432
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "dtypes"
+    value {
+      list {
+        type: DT_INT64
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+        type: DT_FLOAT
+      }
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign"
+  op: "Assign"
+  input: "unclustered/global_step"
+  input: "unclustered/save/RestoreV2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_INT64
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@global_step"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_1"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C10_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:1"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C10_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_2"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C11_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:2"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C11_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_3"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C12_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:3"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C12_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_4"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C13_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:4"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C13_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_5"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C14_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:5"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C14_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_6"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C15_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:6"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C15_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_7"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C16_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:7"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C16_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_8"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C17_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:8"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C17_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_9"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C18_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:9"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C18_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_10"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C19_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:10"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C19_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_11"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C1_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:11"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C1_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_12"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C20_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:12"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C20_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_13"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C21_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:13"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C21_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_14"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C22_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:14"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C22_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_15"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C23_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:15"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C23_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_16"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C24_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:16"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C24_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_17"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C25_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:17"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C25_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_18"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C26_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:18"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C26_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_19"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C2_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:19"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C2_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_20"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C3_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:20"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C3_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_21"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C4_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:21"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C4_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_22"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C5_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:22"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C5_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_23"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C6_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:23"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C6_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_24"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C7_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:24"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C7_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_25"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C8_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:25"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C8_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_26"
+  op: "Assign"
+  input: "unclustered/input_layer/sparse_input_layer/input_layer/C9_embedding/embedding_weights"
+  input: "unclustered/save/RestoreV2:26"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@input_layer/sparse_input_layer/input_layer/C9_embedding/embedding_weights"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 10000
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 10000
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_27"
+  op: "Assign"
+  input: "unclustered/logits/bias"
+  input: "unclustered/save/RestoreV2:27"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@logits/bias"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 1
+          }
+          expressions {
+            constant_value: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_28"
+  op: "Assign"
+  input: "unclustered/logits/kernel"
+  input: "unclustered/save/RestoreV2:28"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@logits/kernel"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          dim {
+            size: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          dim {
+            size: 1
+          }
+          expressions {
+            constant_value: 256
+          }
+          expressions {
+            constant_value: 1
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_29"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/beta/part_0"
+  input: "unclustered/save/RestoreV2:29"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/beta/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_30"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/gamma/part_0"
+  input: "unclustered/save/RestoreV2:30"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/gamma/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_31"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/moving_mean"
+  input: "unclustered/save/RestoreV2:31"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/moving_mean"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_32"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/moving_variance"
+  input: "unclustered/save/RestoreV2:32"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_0/batch_normalization/moving_variance"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_33"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_0/bias/part_0"
+  input: "unclustered/save/RestoreV2:33"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_0/bias/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_34"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_0/kernel/part_0"
+  input: "unclustered/save/RestoreV2:34"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_0/kernel/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 13
+          }
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 13
+          }
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 13
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_35"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/beta/part_0"
+  input: "unclustered/save/RestoreV2:35"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/beta/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_36"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/gamma/part_0"
+  input: "unclustered/save/RestoreV2:36"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/gamma/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_37"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moving_mean"
+  input: "unclustered/save/RestoreV2:37"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moving_mean"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_38"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moving_variance"
+  input: "unclustered/save/RestoreV2:38"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_1/batch_normalization/moving_variance"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_39"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_1/bias/part_0"
+  input: "unclustered/save/RestoreV2:39"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_1/bias/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_40"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_1/kernel/part_0"
+  input: "unclustered/save/RestoreV2:40"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_1/kernel/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 512
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_41"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/beta/part_0"
+  input: "unclustered/save/RestoreV2:41"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/beta/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_42"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/gamma/part_0"
+  input: "unclustered/save/RestoreV2:42"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/gamma/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_43"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/moving_mean"
+  input: "unclustered/save/RestoreV2:43"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/moving_mean"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_44"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/moving_variance"
+  input: "unclustered/save/RestoreV2:44"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_2/batch_normalization/moving_variance"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_45"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_2/bias/part_0"
+  input: "unclustered/save/RestoreV2:45"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_2/bias/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_46"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_2/kernel/part_0"
+  input: "unclustered/save/RestoreV2:46"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_2/kernel/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          dim {
+            size: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          dim {
+            size: 64
+          }
+          expressions {
+            constant_value: 256
+          }
+          expressions {
+            constant_value: 64
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_47"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/beta/part_0"
+  input: "unclustered/save/RestoreV2:47"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/beta/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_48"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/gamma/part_0"
+  input: "unclustered/save/RestoreV2:48"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/gamma/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_49"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moving_mean"
+  input: "unclustered/save/RestoreV2:49"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moving_mean"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_50"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moving_variance"
+  input: "unclustered/save/RestoreV2:50"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_3/batch_normalization/moving_variance"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_51"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_3/bias/part_0"
+  input: "unclustered/save/RestoreV2:51"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_3/bias/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_52"
+  op: "Assign"
+  input: "unclustered/mlp_bot_layer/mlp_bot_hiddenlayer_3/kernel/part_0"
+  input: "unclustered/save/RestoreV2:52"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_bot_layer/mlp_bot_hiddenlayer_3/kernel/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+          dim {
+            size: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 64
+          }
+          dim {
+            size: 16
+          }
+          expressions {
+            constant_value: 64
+          }
+          expressions {
+            constant_value: 16
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_53"
+  op: "Assign"
+  input: "unclustered/mlp_top_layer/mlp_top_hiddenlayer_0/bias/part_0"
+  input: "unclustered/save/RestoreV2:53"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_top_layer/mlp_top_hiddenlayer_0/bias/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_54"
+  op: "Assign"
+  input: "unclustered/mlp_top_layer/mlp_top_hiddenlayer_0/kernel/part_0"
+  input: "unclustered/save/RestoreV2:54"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_top_layer/mlp_top_hiddenlayer_0/kernel/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 432
+          }
+          dim {
+            size: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 432
+          }
+          dim {
+            size: 512
+          }
+          expressions {
+            constant_value: 432
+          }
+          expressions {
+            constant_value: 512
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_55"
+  op: "Assign"
+  input: "unclustered/mlp_top_layer/mlp_top_hiddenlayer_1/bias/part_0"
+  input: "unclustered/save/RestoreV2:55"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_top_layer/mlp_top_hiddenlayer_1/bias/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "unclustered/save/Assign_56"
+  op: "Assign"
+  input: "unclustered/mlp_top_layer/mlp_top_hiddenlayer_1/kernel/part_0"
+  input: "unclustered/save/RestoreV2:56"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_FLOAT
+    }
+  }
+  attr {
+    key: "_class"
+    value {
+      list {
+        s: "loc:@mlp_top_layer/mlp_top_hiddenlayer_1/kernel/part_0"
+      }
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 432
+          }
+          dim {
+            size: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+          dim {
+            size: 432
+          }
+          dim {
+            size: 256
+          }
+          expressions {
+            constant_value: 432
+          }
+          expressions {
+            constant_value: 256
+          }
+        }
+      }
+    }
+  }
+  attr {
+    key: "use_locking"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "validate_shape"
+    value {
+      b: true
+    }
+  }
+}
+node {
+  name: "cluster_0/save/restore_all"
+  op: "NoOp"
+  input: "^unclustered/save/Assign"
+  input: "^unclustered/save/Assign_1"
+  input: "^unclustered/save/Assign_10"
+  input: "^unclustered/save/Assign_11"
+  input: "^unclustered/save/Assign_12"
+  input: "^unclustered/save/Assign_13"
+  input: "^unclustered/save/Assign_14"
+  input: "^unclustered/save/Assign_15"
+  input: "^unclustered/save/Assign_16"
+  input: "^unclustered/save/Assign_17"
+  input: "^unclustered/save/Assign_18"
+  input: "^unclustered/save/Assign_19"
+  input: "^unclustered/save/Assign_2"
+  input: "^unclustered/save/Assign_20"
+  input: "^unclustered/save/Assign_21"
+  input: "^unclustered/save/Assign_22"
+  input: "^unclustered/save/Assign_23"
+  input: "^unclustered/save/Assign_24"
+  input: "^unclustered/save/Assign_25"
+  input: "^unclustered/save/Assign_26"
+  input: "^unclustered/save/Assign_27"
+  input: "^unclustered/save/Assign_28"
+  input: "^unclustered/save/Assign_29"
+  input: "^unclustered/save/Assign_3"
+  input: "^unclustered/save/Assign_30"
+  input: "^unclustered/save/Assign_31"
+  input: "^unclustered/save/Assign_32"
+  input: "^unclustered/save/Assign_33"
+  input: "^unclustered/save/Assign_34"
+  input: "^unclustered/save/Assign_35"
+  input: "^unclustered/save/Assign_36"
+  input: "^unclustered/save/Assign_37"
+  input: "^unclustered/save/Assign_38"
+  input: "^unclustered/save/Assign_39"
+  input: "^unclustered/save/Assign_4"
+  input: "^unclustered/save/Assign_40"
+  input: "^unclustered/save/Assign_41"
+  input: "^unclustered/save/Assign_42"
+  input: "^unclustered/save/Assign_43"
+  input: "^unclustered/save/Assign_44"
+  input: "^unclustered/save/Assign_45"
+  input: "^unclustered/save/Assign_46"
+  input: "^unclustered/save/Assign_47"
+  input: "^unclustered/save/Assign_48"
+  input: "^unclustered/save/Assign_49"
+  input: "^unclustered/save/Assign_5"
+  input: "^unclustered/save/Assign_50"
+  input: "^unclustered/save/Assign_51"
+  input: "^unclustered/save/Assign_52"
+  input: "^unclustered/save/Assign_53"
+  input: "^unclustered/save/Assign_54"
+  input: "^unclustered/save/Assign_55"
+  input: "^unclustered/save/Assign_56"
+  input: "^unclustered/save/Assign_6"
+  input: "^unclustered/save/Assign_7"
+  input: "^unclustered/save/Assign_8"
+  input: "^unclustered/save/Assign_9"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "_XlaAlreadyClustered"
+    value {
+      b: true
+    }
+  }
+  attr {
+    key: "_XlaCluster"
+    value {
+      s: "cluster_0"
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+      }
+    }
+  }
+}
+node {
+  name: "unclustered/_arg_save/Const_0_0"
+  op: "_Arg"
+  device: "/job:localhost/replica:0/task:0/device:CPU:0"
+  attr {
+    key: "T"
+    value {
+      type: DT_STRING
+    }
+  }
+  attr {
+    key: "_output_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "_xla_inferred_output_tensor_shapes"
+    value {
+      list {
+        shape {
+        }
+      }
+    }
+  }
+  attr {
+    key: "index"
+    value {
+      i: 0
+    }
+  }
+}
+library {
+}
+versions {
+  producer: 134
+}

@@ -1,0 +1,21 @@
+HloModule cluster_268__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_1__XlaNumResourceArgs_0_.17, entry_computation_layout={(f32[16<A>,16]{1,0})->f32[16<A>,16]{1,0}}
+
+ENTRY %cluster_268__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_1__XlaNumResourceArgs_0_.17 (arg0.1: f32[16<A>,16]) -> f32[16<A>,16] {
+  %constant.6 = s32[] constant(16), frontend_attributes={dynamic_constant_expr="variable_id: 1",dynamic_constant_index="0"}, metadata={op_type="StridedSlice" op_name="input_layer/sparse_input_layer/input_layer/C23_embedding/strided_slice" source_file="dummy_file_name" source_line=10}
+  %broadcast.7 = s32[2]{0} broadcast(%constant.6), dimensions={}, frontend_attributes={dynamic_constant_expr="variable_id: 1",dynamic_constant_index="0"}, metadata={op_type="StridedSlice" op_name="input_layer/sparse_input_layer/input_layer/C23_embedding/strided_slice" source_file="dummy_file_name" source_line=10}
+  %constant.3 = s32[] constant(16), frontend_attributes={dynamic_constant_expr="variable_id: 1",dynamic_constant_index="0"}, metadata={op_type="StridedSlice" op_name="input_layer/sparse_input_layer/input_layer/C23_embedding/strided_slice" source_file="dummy_file_name" source_line=10}
+  %broadcast.4 = s32[2]{0} broadcast(%constant.3), dimensions={}, frontend_attributes={dynamic_constant_expr="variable_id: 1",dynamic_constant_index="0"}, metadata={op_type="StridedSlice" op_name="input_layer/sparse_input_layer/input_layer/C23_embedding/strided_slice" source_file="dummy_file_name" source_line=10}
+  %slice.5 = s32[1]{0} slice(%broadcast.4), slice={[0:1]}, metadata={op_type="StridedSlice" op_name="input_layer/sparse_input_layer/input_layer/C23_embedding/strided_slice" source_file="dummy_file_name" source_line=10}
+  %reshape.8 = s32[] reshape(%slice.5), metadata={op_type="StridedSlice" op_name="input_layer/sparse_input_layer/input_layer/C23_embedding/strided_slice" source_file="dummy_file_name" source_line=10}
+  %reshape.10 = s32[1]{0} reshape(%reshape.8), metadata={op_type="Pack" op_name="input_layer/sparse_input_layer/input_layer/C23_embedding/Reshape/shape" source_file="dummy_file_name" source_line=10}
+  %constant.9 = s32[] constant(16), metadata={op_type="Pack" op_name="input_layer/sparse_input_layer/input_layer/C23_embedding/Reshape/shape" source_file="dummy_file_name" source_line=10}
+  %reshape.11 = s32[1]{0} reshape(%constant.9), metadata={op_type="Pack" op_name="input_layer/sparse_input_layer/input_layer/C23_embedding/Reshape/shape" source_file="dummy_file_name" source_line=10}
+  %concatenate.12 = s32[2]{0} concatenate(%reshape.10, %reshape.11), dimensions={0}, metadata={op_type="Pack" op_name="input_layer/sparse_input_layer/input_layer/C23_embedding/Reshape/shape" source_file="dummy_file_name" source_line=10}
+  %arg0.1 = f32[16<A>,16]{1,0} parameter(0), parameter_replication={false}
+  %reshape.2 = f32[16<A>,16]{1,0} reshape(%arg0.1)
+  %reshape.13 = f32[16<A>,16]{1,0} reshape(%reshape.2), metadata={op_type="Reshape" op_name="input_layer/sparse_input_layer/input_layer/C23_embedding/Reshape" source_file="dummy_file_name" source_line=10}
+  %reshape.14 = f32[16<A>,16]{1,0} reshape(%reshape.13), metadata={op_name="XLA_Retvals"}
+  %tuple.15 = (f32[16<A>,16]{1,0}) tuple(%reshape.14), metadata={op_name="XLA_Retvals"}
+  ROOT %get-tuple-element.16 = f32[16<A>,16]{1,0} get-tuple-element(%tuple.15), index=0, metadata={op_name="XLA_Retvals"}
+}
+

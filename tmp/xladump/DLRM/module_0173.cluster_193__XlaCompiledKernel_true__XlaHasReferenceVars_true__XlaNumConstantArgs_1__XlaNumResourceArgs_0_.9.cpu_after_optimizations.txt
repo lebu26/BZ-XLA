@@ -1,0 +1,8 @@
+HloModule cluster_193__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_1__XlaNumResourceArgs_0_.9, is_scheduled=true, entry_computation_layout={(s64[16<A>]{0}, s64[16<A>]{0})->s64[16<A>]{0}}
+
+ENTRY %cluster_193__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_1__XlaNumResourceArgs_0_.9 (arg0.1: s64[16<A>], arg1.2: s64[16<A>]) -> s64[16<A>] {
+  %arg0.1 = s64[16<A>]{0} parameter(0), parameter_replication={false}
+  %arg1.2 = s64[16<A>]{0} parameter(1), parameter_replication={false}
+  ROOT %gather.5 = s64[16<A>]{0} gather(%arg0.1, %arg1.2), offset_dims={}, collapsed_slice_dims={0}, start_index_map={0}, index_vector_dim=1, slice_sizes={1}, metadata={op_type="GatherV2" op_name="input_layer/sparse_input_layer/input_layer/C5_embedding/C5_embedding_weights/GatherV2_2" source_file="dummy_file_name" source_line=10}
+}
+

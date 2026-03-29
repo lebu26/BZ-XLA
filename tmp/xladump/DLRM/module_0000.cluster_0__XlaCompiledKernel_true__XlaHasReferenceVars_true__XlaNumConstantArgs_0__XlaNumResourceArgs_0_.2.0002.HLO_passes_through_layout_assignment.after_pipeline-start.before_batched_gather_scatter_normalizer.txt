@@ -1,0 +1,6 @@
+HloModule cluster_0__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.2, entry_computation_layout={()->()}
+
+ENTRY %cluster_0__XlaCompiledKernel_true__XlaHasReferenceVars_true__XlaNumConstantArgs_0__XlaNumResourceArgs_0_.2 () -> () {
+  ROOT %tuple.1 = () tuple(), metadata={op_name="XLA_Retvals"}
+}
+
